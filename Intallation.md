@@ -1,0 +1,1 @@
+MVPAlab toolbox installation is quite simple.
