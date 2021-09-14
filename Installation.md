@@ -1,3 +1,7 @@
+# Compatibility and requirements
+
+The MVPAlab Toolbox has been designed to be fully compatible with MATLAB 9.0 (R2016a) and above. This restriction is only applicable to the graphic user interface, which has been developed using App Designer, introduced in the 9.0 version. Custom MVPAlab scripts can be executed under older MATLAB versions.
+
 # Installation steps
 
 The MVPAlab toolbox installation is quite simple:
