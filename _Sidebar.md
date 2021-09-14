@@ -2,7 +2,7 @@
 
 # Overview
 
-[Installation](https://github.com/dlopezg/mvpalab/wiki/Installation)
+[**Installation**](https://github.com/dlopezg/mvpalab/wiki/Installation)
 
 
 
