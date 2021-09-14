@@ -3,8 +3,8 @@
 # Overview
 
 [**Installation**](https://github.com/dlopezg/mvpalab/wiki/Installation)
-> [1. Compatibility and requirements](https://github.com/dlopezg/mvpalab/wiki/Installation#compatibility-and-requirements)
-> [2. Installation steps](https://github.com/dlopezg/mvpalab/wiki/Installation#installation-steps)
+> [Compatibility and requirements](https://github.com/dlopezg/mvpalab/wiki/Installation#compatibility-and-requirements)
+> [Installation steps](https://github.com/dlopezg/mvpalab/wiki/Installation#installation-steps)
 
 
 
