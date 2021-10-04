@@ -8,6 +8,7 @@
 * [Run MVPAlab Toolbox](https://github.com/dlopezg/mvpalab/wiki/Installation#installation-steps)
 
 ## [**Getting started**](https://github.com/dlopezg/mvpalab/wiki/Getting-Started)
+* [Prepare your data](https://github.com/dlopezg/mvpalab/wiki/Getting-Started#prepare-your-data)
 
 
 
