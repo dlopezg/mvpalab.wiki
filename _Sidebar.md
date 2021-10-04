@@ -9,10 +9,12 @@
 
 ## [**Getting started**](https://github.com/dlopezg/mvpalab/wiki/Getting-Started)
 * [Prepare your data](https://github.com/dlopezg/mvpalab/wiki/Getting-Started#prepare-your-data)
-* [Create new study](https://github.com/dlopezg/mvpalab/wiki/Getting-Started#create-new-study)
-* [Import your dataset](https://github.com/dlopezg/mvpalab/wiki/Getting-Started#import-your-dataset)
+* [Graphic User Interface](https://github.com/dlopezg/mvpalab/wiki/Getting-Started#graphic-user-interface)
+* [Building custom scripts](https://github.com/dlopezg/mvpalab/wiki/Getting-Started#building-custom-scripts)
 
-
+## [**Analysis configuration**](https://github.com/dlopezg/mvpalab/wiki/Analysis-Configuration)
+* [Defining a configuration file](https://github.com/dlopezg/mvpalab/wiki/Getting-Started#defining-a-configuration-file)
+* [Defining a configuration file](https://github.com/dlopezg/mvpalab/wiki/Getting-Started#defining-a-configuration-file)
 
 
 ***
