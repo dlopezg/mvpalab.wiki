@@ -9,6 +9,8 @@
 
 ## [**Getting started**](https://github.com/dlopezg/mvpalab/wiki/Getting-Started)
 * [Prepare your data](https://github.com/dlopezg/mvpalab/wiki/Getting-Started#prepare-your-data)
+* [Create new study](https://github.com/dlopezg/mvpalab/wiki/Getting-Started#create-new-study)
+* [Import your dataset](https://github.com/dlopezg/mvpalab/wiki/Getting-Started#import-your-dataset)
 
 
 
