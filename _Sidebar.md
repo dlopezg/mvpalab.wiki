@@ -15,6 +15,12 @@
 ## [**Analysis configuration**](https://github.com/dlopezg/mvpalab/wiki/Analysis-Configuration)
 * [Defining a configuration file](https://github.com/dlopezg/mvpalab/wiki/Getting-Started#defining-a-configuration-file)
 * [Participants and data directories](https://github.com/dlopezg/mvpalab/wiki/Getting-Started#participants-and-data-directories)
+* [Trial average](https://github.com/dlopezg/mvpalab/wiki/Getting-Started#trial-average)
+* [Balanced dataset](https://github.com/dlopezg/mvpalab/wiki/Getting-Started#balanced-dataset)
+* [Data normalization](https://github.com/dlopezg/mvpalab/wiki/Getting-Started#data-normalization)
+* [Data smoothing](https://github.com/dlopezg/mvpalab/wiki/Getting-Started#data-smoothing)
+* [Analysis timing](https://github.com/dlopezg/mvpalab/wiki/Getting-Started#analysis-timing)
+* [Dimensionality reduction](https://github.com/dlopezg/mvpalab/wiki/Getting-Started#dimensionality-reduction)
 
 
 ***
