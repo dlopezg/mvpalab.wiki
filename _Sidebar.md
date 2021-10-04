@@ -21,6 +21,13 @@
 * [Data smoothing](https://github.com/dlopezg/mvpalab/wiki/Getting-Started#data-smoothing)
 * [Analysis timing](https://github.com/dlopezg/mvpalab/wiki/Getting-Started#analysis-timing)
 * [Dimensionality reduction](https://github.com/dlopezg/mvpalab/wiki/Getting-Started#dimensionality-reduction)
+* [Analysis timing](https://github.com/dlopezg/mvpalab/wiki/Getting-Started#analysis-timing)
+* [Classification model](https://github.com/dlopezg/mvpalab/wiki/Getting-Started#classification-model)
+* [Cross-validation](https://github.com/dlopezg/mvpalab/wiki/Getting-Started#cross-validation)
+* [Performance metrics](https://github.com/dlopezg/mvpalab/wiki/Getting-Started#performance-metrics)
+* [Parallel computation](https://github.com/dlopezg/mvpalab/wiki/Getting-Started#parallel-computation)
+
+
 
 
 ***
