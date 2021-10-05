@@ -30,7 +30,6 @@
 ## [**Main decoding analyses**](https://github.com/dlopezg/mvpalab/wiki/Main-Analyses)
 * [Multivariate Pattern Analysis (MVPA)](https://github.com/dlopezg/mvpalab/wiki/Main-Analyses#multivariate-pattern-analysis)
 * [Multivariate Cross-Classification (MVCC)](https://github.com/dlopezg/mvpalab/wiki/Main-Analyses#multivariate-cross-classification)
-* [Multivariate Cross-Classification (MVCC)](https://github.com/dlopezg/mvpalab/wiki/Main-Analyses#multivariate-cross-classification)
 * [Temporal generalization matrix](https://github.com/dlopezg/mvpalab/wiki/Main-Analyses#temporal-generalization-matrix)
 * [Feature contribution analysis](https://github.com/dlopezg/mvpalab/wiki/Main-Analyses#feature-contribution-analysis)
 * [Frequency contribution analysis](https://github.com/dlopezg/mvpalab/wiki/Main-Analyses#frequency-contribution-analysis)
