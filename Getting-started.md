@@ -30,6 +30,8 @@ Creating new studies in MVPAlab using the GUI is very intuitive. Users only need
 
 ### Configure the analysis:
 
+![GUI](https://imgur.com/jdOg6Pc.png)
+
 Before computing a decoding analysis, additional details of configuration are required. Users have to specify the locations of the epoched datasets and label each condition with a condition identifier. All the relevant parameters of the decoding analysis are set to its default value and can be modified within this configuration window. These configuration parameters include a wide range of processes that can be executed during the decoding analysis, such as: data normalization, data smoothing, trial averaging, analysis timing, dimensionality reduction, balance datasets and others. 
 
 Additionally, the employed classification models can also be designed here. Users can choose between different classification algorithms, kernel functions, cross-validation strategies and select several output performance metrics. They can enable the computation of the temporal generalization matrix, activate parallel com-putation or configure statistical analyses.
