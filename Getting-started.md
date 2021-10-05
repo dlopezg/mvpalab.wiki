@@ -26,7 +26,7 @@ Using this interface, users can **create new studies**, **open previously create
 
 ### Create new study:
 
-Creating new studies in MVPAlab using the GUI is very intuitive. Users only need to specify the type of analysis required from the dropdown menu and select the study location folder. Results, configuration and other study-related files will be hierarchically stored in this directory. Once everything is selected, clicking the configuration button will create the project folder structure and launch the analysis configuration window.
+Creating new studies in MVPAlab using the GUI is very intuitive. Users only need to specify **(1)** the type of analysis required from the dropdown menu and **(2)** select the study location folder. Results, configuration and other study-related files will be hierarchically stored in this directory. Once everything is selected, clicking the configuration button **(3)** will create the project folder structure and launch the analysis configuration window.
 
 ![GUI](https://imgur.com/jdOg6Pc.png)
 
