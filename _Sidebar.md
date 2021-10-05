@@ -37,6 +37,9 @@
 ## [**Statistics**](https://github.com/dlopezg/mvpalab/wiki/Statistics)
 * [Cluster-based permutation test](https://github.com/dlopezg/mvpalab/wiki/Statistics#cluster-based-permutation-test)
 
+## [**Results representation**](https://github.com/dlopezg/mvpalab/wiki/Results-representation)
+* [Cluster-based permutation test](https://github.com/dlopezg/mvpalab/wiki/Statistics#cluster-based-permutation-test)
+
 
 ***
 ![logo](https://imgur.com/0h1R0nN.png)
