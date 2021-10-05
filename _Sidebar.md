@@ -28,7 +28,7 @@
 * [Parallel computation](https://github.com/dlopezg/mvpalab/wiki/Analysis-Configuration#parallel-computation)
 
 ## [**Main decoding analyses**](https://github.com/dlopezg/mvpalab/wiki/Main-Analyses)
-* [Time-resolved Multivariate Pattern Analysis (MVPA) average](https://github.com/dlopezg/mvpalab/wiki/Main-Analyses#time-resolved-multivariate-pattern-analysis)
+* [Time-resolved Multivariate Pattern Analysis (MVPA)](https://github.com/dlopezg/mvpalab/wiki/Main-Analyses#time-resolved-multivariate-pattern-analysis)
 
 
 ***
