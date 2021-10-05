@@ -10,6 +10,8 @@ If **EEGlab** was used for the data preprocessing, users should save the entire 
 In the same way, if **FieldTrip** is used, users must save the entire data structure, as MVPAlab reads the required subject’s data from `data.trial`, `data.time` and `data.fsample`.
 
 
+
+
 # Graphic User Interface
 
 Once MVPAlab is installed, the graphic user interface can be launched by typing the following command in the MATLAB command line:
@@ -20,4 +22,7 @@ The initial MVPAlab window should appear as shown in the following figure:
 
 ![MVPAlab](https://imgur.com/m8RWwir.png)
 
-Using this interface, users can **create new studies**, **open pre-viously created** projects or **open the plotting utility**. Creating new studies in MVPAlab using the GUI is very simple and intuitive. Researchers only need to specify the type of analy-sis required from the dropdown menu and select the study location folder. Results, configuration and other study-related files will be hierarchically stored in this directory.
+Using this interface, users can **create new studies**, **open previously created** projects or **open the plotting utility**. 
+
+## Create new study
+Creating new studies in MVPAlab using the GUI is very simple and intuitive. Researchers only need to specify the type of analy-sis required from the dropdown menu and select the study location folder. Results, configuration and other study-related files will be hierarchically stored in this directory.
