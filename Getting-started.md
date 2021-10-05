@@ -11,3 +11,7 @@ In the same way, if **FieldTrip** is used, users must save the entire data struc
 
 
 # Graphic User Interface
+
+Once MVPAlab is installed, the graphic user interface can be launched by typing the following command in the MATLAB command line:
+
+`>> mvpalab`
