@@ -9,8 +9,7 @@ If **EEGlab** was used for the data preprocessing, users should save the entire 
 ### Epoched Fieldtrip data:
 In the same way, if **FieldTrip** is used, users must save the entire data structure, as MVPAlab reads the required subject’s data from `data.trial`, `data.time` and `data.fsample`.
 
-
-
+<br/><br/>
 
 # Graphic User Interface
 
