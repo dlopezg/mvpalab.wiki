@@ -43,11 +43,13 @@ Before computing a decoding analysis, additional details of configuration are re
 
 > A detailed description of the following parameters and techniques can be found in [Analysis configuration](https://github.com/dlopezg/mvpalab/wiki/Analysis-Configuration) section.
 
-Additionally, the employed classification models can also be designed here. Users can choose between **(15)** different classification algorithms, **(16)** kernel functions, **(17)** cross-validation strategies, **(18)** model optimization, and **(19)** select several output performance metrics. You can also activate parallel computation **(20)** or configure statistical analyses.
+Additionally, the employed classification models can also be designed here. Users can choose between **(15)** different classification algorithms, **(16)** kernel functions, **(17)** cross-validation strategies, **(18)** model optimization, and **(19)** select several output performance metrics. You can also activate parallel computation **(20)**.
 
 ![GUI-conf-model](https://imgur.com/lYGr10k.png)
 
 ### Statistical analysis configuration:
 
 > A detailed description of the cluster-based permutation approach can be found in the [Statistics](https://github.com/dlopezg/mvpalab/wiki/Statistics) section.
+
+Finally, users can **(21)** enable and configure a non-parametric cluster-based permutation analysis, which is necessary to draw statistical inferences at the group level. The total number of permutations (at a group **(22)** and subject **(23)** level) and the **(24)** above and **(25)** below chance significance levels can be set in this configuration windows. 
  
