@@ -9,7 +9,7 @@ If **EEGlab** was used for the data preprocessing, users should save the entire 
 ### Epoched Fieldtrip data:
 In the same way, if **FieldTrip** is used, users must save the entire data structure, as MVPAlab reads the required subject’s data from `data.trial`, `data.time` and `data.fsample`.
 
-<br/><br/>
+<br/><br/><br/>
 
 # Graphic User Interface
 
@@ -22,6 +22,8 @@ The initial MVPAlab window should appear as shown in the following figure:
 ![MVPAlab](https://imgur.com/m8RWwir.png)
 
 Using this interface, users can **create new studies**, **open previously created** projects or **open the plotting utility**. 
+
+<br/><br/>
 
 ## Create new study:
 
@@ -54,3 +56,7 @@ Additionally, the employed classification models can also be designed here. User
 Finally, users can **(21)** enable and configure a non-parametric cluster-based permutation analysis, which is necessary to draw statistical inferences at the group level. The total number of permutations (at a group **(22)** and subject **(23)** level) as well as the above and below chance significance levels (for **(24)** performance and **(25)** cluster size) can be set in this configuration windows.
 
 ![GUI-conf_stats](https://imgur.com/AcTdz7o.png)
+
+<br/><br/>
+
+## Compute the decoding analysis:
