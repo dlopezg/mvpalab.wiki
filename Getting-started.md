@@ -51,5 +51,5 @@ Additionally, the employed classification models can also be designed here. User
 
 > A detailed description of the cluster-based permutation approach can be found in the [Statistics](https://github.com/dlopezg/mvpalab/wiki/Statistics) section.
 
-Finally, users can **(21)** enable and configure a non-parametric cluster-based permutation analysis, which is necessary to draw statistical inferences at the group level. The total number of permutations (at a group **(22)** and subject **(23)** level) and the **(24)** above and **(25)** below chance significance levels can be set in this configuration windows. 
+Finally, users can **(21)** enable and configure a non-parametric cluster-based permutation analysis, which is necessary to draw statistical inferences at the group level. The total number of permutations (at a group **(22)** and subject **(23)** level) as well as the above and below chance significance levels (for **(24)** performance and **(25)** cluster size) can be set in this configuration windows.
  
