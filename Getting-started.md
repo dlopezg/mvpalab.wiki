@@ -31,14 +31,19 @@ Creating new studies in MVPAlab using the GUI is very intuitive. Users only need
 
 ## Configure the analysis:
 
-**_General configuration:_** Before computing a decoding analysis, additional details of configuration are required. Users have to specify the locations of the epoched datasets **(5)** and label each condition with a condition identifier **(6)**. All the relevant parameters of the decoding analysis are set to its default value and can be modified within this configuration window. These configuration parameters include a wide range of processes that can be executed during the decoding analysis, such as: **(7)** analysis timing, **(8)** feature extraction, **(9)** trial averaging, **(10)** balance datasets, **(11)** dimensionality reduction, **(12)** data smoothing, **(13)** data normalization or enable the computation of the temporal generalization matrix **(14)**. 
+### General configuration:
+Before computing a decoding analysis, additional details of configuration are required. Users have to specify the locations of the epoched datasets **(5)** and label each condition with a condition identifier **(6)**. All the relevant parameters of the decoding analysis are set to its default value and can be modified within this configuration window. These configuration parameters include a wide range of processes that can be executed during the decoding analysis, such as: **(7)** analysis timing, **(8)** feature extraction, **(9)** trial averaging, **(10)** balance datasets, **(11)** dimensionality reduction, **(12)** data smoothing, **(13)** data normalization or enable the computation of the temporal generalization matrix **(14)**. 
 
 > A detailed explanation of previously mentioned parameters can be found in [Analysis configuration](https://github.com/dlopezg/mvpalab/wiki/Analysis-Configuration) section.
 
 ![GUI-conf-general](https://imgur.com/RQJaeCD.png)
 
-**_Classification model configuration:_** Additionally, the employed classification models can also be designed here. Users can choose between **(15)** different classification algorithms, **(16)** kernel functions, **(17)** cross-validation strategies, **(18)** model optimization, and **(19)** select several output performance metrics. You can also activate parallel computation **(20)** or configure statistical analyses.
+### Classification model configuration: 
+Additionally, the employed classification models can also be designed here. Users can choose between **(15)** different classification algorithms, **(16)** kernel functions, **(17)** cross-validation strategies, **(18)** model optimization, and **(19)** select several output performance metrics. You can also activate parallel computation **(20)** or configure statistical analyses.
 
 > A detailed explanation of previously mentioned parameters can be found in [Analysis configuration](https://github.com/dlopezg/mvpalab/wiki/Analysis-Configuration) section.
 
 ![GUI-conf-model](https://imgur.com/lYGr10k.png)
+
+### Statistical analysis configuration:
+ 
