@@ -37,4 +37,4 @@ Creating new studies in MVPAlab using the GUI is very intuitive. Users only need
 
 **Model configuration:** Additionally, the employed classification models can also be designed here. Users can choose between **(15)** different classification algorithms, **(16)** kernel functions, **(17)** cross-validation strategies, **(18)** model optimization, and **(19)** select several output performance metrics. You can also activate parallel computation **(20)** or configure statistical analyses.
 
-[GUI-conf-model](https://imgur.com/lYGr10k)
+[GUI-conf-model](https://imgur.com/lYGr10k.png)
