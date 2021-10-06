@@ -55,4 +55,6 @@ Finally, users can **(21)** enable and configure a non-parametric cluster-based 
 
 ![GUI-conf_stats](https://imgur.com/AcTdz7o.png)
 
+
 ## Compute the decoding analysis:
+Once the configuration parameters are correctly specified, the computation of the multivariate analysis can be started by clicking the Start analysis button **(26)**. Depending on the size of the dataset and the selected configuration, this process may be time-consuming and CPU/memory demanding. Anyhow, during the computation of the entire analysis pipeline, MVPAlab prompts in the MATLAB command window detailed information of the processes being executed **(27)**.
