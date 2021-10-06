@@ -48,4 +48,6 @@ Additionally, the employed classification models can also be designed here. User
 ![GUI-conf-model](https://imgur.com/lYGr10k.png)
 
 ### Statistical analysis configuration:
+
+> A detailed description of the cluster-based permutation approach can be found in [Statistical Analyses](https://github.com/dlopezg/mvpalab/wiki/Statistical-Analyses) section.
  
