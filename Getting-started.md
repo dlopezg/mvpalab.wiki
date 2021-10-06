@@ -23,8 +23,6 @@ The initial MVPAlab window should appear as shown in the following figure:
 
 Using this interface, users can **create new studies**, **open previously created** projects or **open the plotting utility**. 
 
-<br/><br/>
-
 ## Create new study:
 
 Creating new studies in MVPAlab using the GUI is very intuitive. Users only need to specify **(1)** the type of analysis required from the dropdown menu and **(2)** select the study location folder. Results, configuration and other study-related files will be hierarchically stored in this directory. Once everything is selected, clicking the configuration button **(3)** will create the project folder structure and launch the analysis configuration window **(4)**.
@@ -56,7 +54,5 @@ Additionally, the employed classification models can also be designed here. User
 Finally, users can **(21)** enable and configure a non-parametric cluster-based permutation analysis, which is necessary to draw statistical inferences at the group level. The total number of permutations (at a group **(22)** and subject **(23)** level) as well as the above and below chance significance levels (for **(24)** performance and **(25)** cluster size) can be set in this configuration windows.
 
 ![GUI-conf_stats](https://imgur.com/AcTdz7o.png)
-
-<br/><br/>
 
 ## Compute the decoding analysis:
