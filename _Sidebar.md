@@ -7,7 +7,7 @@
 * [Installation steps](https://github.com/dlopezg/mvpalab/wiki/Installation#installation-steps)
 * [Run MVPAlab Toolbox](https://github.com/dlopezg/mvpalab/wiki/Installation#installation-steps)
 
-## [**Getting started**](https://github.com/dlopezg/mvpalab/wiki/Getting-Started)
+## [**Getting started**]
 * [Prepare your data](https://github.com/dlopezg/mvpalab/wiki/Prepare-Your-Data)
 * [Graphic User Interface](https://github.com/dlopezg/mvpalab/wiki/Graphic-User-Interface)
 * [Building custom scripts](https://github.com/dlopezg/mvpalab/wiki/Building-custom-scripts)
