@@ -72,21 +72,23 @@ For the graphical representation of the results, MVPAlab also offers an intuitiv
 
 The intuitive and easy-to-use GUI is not the only way to utilize this software. For those researchers looking for flexibility and automation, MVPAlab implements several high-level functions to easily set up a custom decoding analysis. The complete analysis pipeline can be divided into five main steps and runs as follows:
 
+```
+% [1] - Initialize MVPAlab toolbox:
+cfg = mvpalab_init();
 
-`% [1] - Initialize MVPAlab toolbox:`
-`cfg = mvpalab_init();`
+% [2] - Run the configuration file:
+run cfg_file.m
 
-`% [2] - Run the configuration file:`
-`run cfg_file.m`
+% [3] – Import data and extract feature vectors:
+[cfg,data,fv] = mvpalab_import(cfg);
 
-`% [3] – Import data and extract feature vectors:`
-`[cfg,data,fv] = mvpalab_import(cfg);`
+% [4] – Compute a multivariate analysis:
+[result,cfg] = mvpalab_mvpa(cfg,fv);
 
-`% [4] – Compute a multivariate analysis:`
-`[result,cfg] = mvpalab_mvpa(cfg,fv);`
+% [5] – Plot the results:
+run plot_file.m
 
-`% [5] – Plot the results:`
-`run plot_file.m`
+```
 
 
 
