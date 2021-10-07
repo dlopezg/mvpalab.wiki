@@ -25,6 +25,51 @@ First, the function `mvpalab_init()` initializes the toolbox. This function retu
 ### Run the configuration file:
 For the sake of clarity and for maintaining a clean code organization, all the configuration code should be placed in an external configuration file `cfg_file.m`. This file will be executed after the toolbox initialization. Users should modify this configuration variable to set up the desired configuration for a specific decoding analysis.
 
+The first required information that should be specified by the user is the working directory and the location of the dataset to be imported and analyzed. This includes, for each class or condition, the name of each individual subject data file and the complete path of the class folder. These parameters can be defined in the configuration file as follows:
+
+_**cfg_file.m**_
+```matlab
+
+% Working directory:
+cfg.location = pwd;
+
+% Conditions data paths:
+cfg.study.dataPaths{1,1} = 'C:\...\class_a\'; % Condition A
+cfg.study.dataPaths{1,2} = 'C:\...\class_b\'; % Condition B
+
+% Subjects data files:
+cfg.study.dataFiles{1,1} = { % Condition A
+     ‘subject_01.mat’, 
+     ‘subject_02.mat’, 
+     ‘subject_03.mat’
+};
+cfg.study.dataFiles{1,2} = { % Condition B
+     ‘subject_01.mat’, 
+     ‘subject_02.mat’, 
+     ‘subject_03.mat’
+};
+
+```
+
+Before computing the multivariate decoding analysis, the MVPAlab Toolbox can be used to execute several preprocessing procedures that may improve the final results in different ways (e.g. increasing accuracy, avoiding skewed results, data normalization, data smoothing, etc.). The default configuration of each of these procedures is initialized when MVPAlab toolbox is launched. However, these procedures and their configuration parameters can be adjusted in this file to meet the required specific analysis conditions. In section **LINK** all of these preprocessing procedures and their configuration parameters will be meticulously described.
+
+For example, different performance metrics can be enabled/disabled as follows:
+
+_**cfg_file.m**_
+```matlab
+
+cfg.classmodel.roc       = true;
+cfg.classmodel.auc       = true;
+cfg.classmodel.confmat   = false;
+cfg.classmodel.precision = false;
+cfg.classmodel.recall    = false;
+cfg.classmodel.f1score   = false;
+cfg.classmodel.wvector   = false;
+
+```
+
+
+
 ### Import data and extract feature vectors:
 Once the MVPAlab toolbox is initialized and a specific analysis configured, the function `mvpalab_import(cfg)` imports and preprocess the datasets provided, according to the configuration file `cfg`. This function returns a copy of the preprocessed data `data`, which can be omitted to save memory, and the extracted feature vectors `fv`, which will be the input for the classification models. 
 
@@ -34,3 +79,11 @@ FOTO
 
 For each participant, timepoint and trial, two feature vectors (one for each condition or class) are generated, consisting of the raw potential (or any other feature such the power enve-lope) measured in all electrodes. The feature vector and data variables are cell arrays structured as follows: `[1 x subjects]`. 
 Each cell in `fv` contains a data matrix `X` with the feature vectors of individual subjects `[trials x features x timepoints]` and a logical vector `Y` including the true labels of the subject's dataset. The `data` variable contains, for each condition, a data matrix including the preprocessed dataset `[features x timepoints x trials]`.
+
+### Compute a multivariate decoding analysis:
+Next, the function `mvpalab_mvpa(cfg,fv)` computes the multivariate pattern analysis. Other functions are available for different analyses, such as: 
+
+1. `mvpalab_mvcc(cfg,fv)` for multivariate cross-classification analysis.
+2. `mvpalab_sfilter(cfg,fv)` for frequency contribution analysis. 
+
+These functions return the variable `result`, which includes the time-resolved decoding performance for every performance metric enabled in the configuration file. In addition, the `result` files are automatically saved in separate folders in the project directory. 
