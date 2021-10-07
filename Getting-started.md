@@ -91,8 +91,13 @@ run plot_file.m
 
 
 
-**Initialize MVPAlab toolbox:**
+### Initialize MVPAlab toolbox:
 First, the function `mvpalab_init()` initializes the toolbox. This function returns a default configuration structure `cfg`, which consist of all the required configuration parameters for an analysis. Please see the Material and Methods section for a detailed description of each field of the configuration variable.
 
-**Run the configuration file:**
+### Run the configuration file:
 For the sake of clarity and for maintaining a clean code organization, all the configuration code should be placed in an external configuration file `cfg_file.m`. This file will be executed after the toolbox initialization. Users should modify this configuration variable to set up the desired configuration for a specific decoding analysis.
+
+### Import data and extract feature vectors:
+Once the MVPAlab toolbox is initialized and a specific analysis configured, the function `mvpalab_import(cfg)` imports and preprocess the datasets provided, according to the configuration file `cfg`. This function returns a copy of the preprocessed data `data`, which can be omitted to save memory, and the extracted feature vectors `fv`, which will be the input for the classification models. 
+
+Please see Section 2.3 Importing Data and Feature Extraction for a more detailed explanation of the feature extraction process. 
