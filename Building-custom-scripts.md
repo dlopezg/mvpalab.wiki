@@ -19,10 +19,10 @@ run plot_file.m
 
 
 
-### Initialize MVPAlab toolbox:
+### 1. Initialize MVPAlab toolbox:
 First, the function `mvpalab_init()` initializes the toolbox. This function returns a default configuration structure `cfg`, which consist of all the required configuration parameters for an analysis. Please see the Material and Methods section for a detailed description of each field of the configuration variable.
 
-### Run the configuration file:
+### 2. Run the configuration file:
 For the sake of clarity and for maintaining a clean code organization, all the configuration code should be placed in an external configuration file `cfg_file.m`. This file will be executed after the toolbox initialization. Users should modify this configuration variable to set up the desired configuration for a specific decoding analysis.
 
 The first required information that should be specified by the user is the working directory and the location of the dataset to be imported and analyzed. This includes, for each class or condition, the name of each individual subject data file and the complete path of the class folder. These parameters can be defined in the configuration file as follows:
@@ -70,7 +70,7 @@ cfg.classmodel.wvector   = false;
 
 
 
-### Import data and extract feature vectors:
+### 3. Import data and extract feature vectors:
 Once the MVPAlab toolbox is initialized and a specific analysis configured, the function `mvpalab_import(cfg)` imports and preprocess the datasets provided, according to the configuration file `cfg`. This function returns a copy of the preprocessed data `data`, which can be omitted to save memory, and the extracted feature vectors `fv`, which will be the input for the classification models. 
 
 During the feature extraction step, feature vectors are defined as a selection/combination of variables of the original dataset. Typical multivariate analyses use the raw voltage of the signal as a feature for the classification, but other characteristics, such the power envelope of the signal, can also be used as features. These feature vectors are extracted as shown in the following figure:
@@ -80,7 +80,7 @@ During the feature extraction step, feature vectors are defined as a selection/c
 For each participant, timepoint and trial, two feature vectors (one for each condition or class) are generated, consisting of the raw potential (or any other feature such the power enve-lope) measured in all electrodes. The feature vector and data variables are cell arrays structured as follows: `[1 x subjects]`. 
 Each cell in `fv` contains a data matrix `X` with the feature vectors of individual subjects `[trials x features x timepoints]` and a logical vector `Y` including the true labels of the subject's dataset. The `data` variable contains, for each condition, a data matrix including the preprocessed dataset `[features x timepoints x trials]`.
 
-### Compute a multivariate decoding analysis:
+### 4. Compute a multivariate decoding analysis:
 Next, the function `mvpalab_mvpa(cfg,fv)` computes the multivariate pattern analysis. Other functions are available for different analyses, such as: 
 
 1. `mvpalab_mvcc(cfg,fv)` for multivariate cross-classification analysis.
