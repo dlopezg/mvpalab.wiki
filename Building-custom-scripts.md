@@ -112,7 +112,7 @@ Finally, in addition to the graphic user interface, MVPAlab includes several plo
 
 Here you can find an example of a basic plot file:
 
-´´´matlab
+```matlab
 
 % Initialize and configure plots:
 graph = mvpalab_plotinit();
@@ -148,7 +148,7 @@ figure;
 hold on
 mvpalab_plotcr(graph,cfg,result,stats);
 
-´´´
+```
 
 This code produces the following plot:
 
