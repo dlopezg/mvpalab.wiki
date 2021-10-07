@@ -18,11 +18,16 @@ run plot_file.m
 ```
 
 
+<br/>
 
-### 1. Initialize MVPAlab toolbox:
+## 1. Initialize MVPAlab toolbox:
+
 First, the function `mvpalab_init()` initializes the toolbox. This function returns a default configuration structure `cfg`, which consist of all the required configuration parameters for an analysis. Please see the Material and Methods section for a detailed description of each field of the configuration variable.
 
-### 2. Run the configuration file:
+<br/>
+
+## 2. Run the configuration file:
+
 For the sake of clarity and for maintaining a clean code organization, all the configuration code should be placed in an external configuration file `cfg_file.m`. This file will be executed after the toolbox initialization. Users should modify this configuration variable to set up the desired configuration for a specific decoding analysis.
 
 The first required information that should be specified by the user is the working directory and the location of the dataset to be imported and analyzed. This includes, for each class or condition, the name of each individual subject data file and the complete path of the class folder. These parameters can be defined in the configuration file as follows:
@@ -51,7 +56,7 @@ cfg.study.dataFiles{1,2} = { % Condition B
 
 ```
 
-Before computing the multivariate decoding analysis, the MVPAlab Toolbox can be used to execute several preprocessing procedures that may improve the final results in different ways (e.g. increasing accuracy, avoiding skewed results, data normalization, data smoothing, etc.). The default configuration of each of these procedures is initialized when MVPAlab toolbox is launched. However, these procedures and their configuration parameters can be adjusted in this file to meet the required specific analysis conditions. In section **LINK** all of these preprocessing procedures and their configuration parameters will be meticulously described.
+Before computing the multivariate decoding analysis, the MVPAlab Toolbox can be used to execute several preprocessing procedures that may improve the final results in different ways (e.g. increasing accuracy, avoiding skewed results, data normalization, data smoothing, etc.). The default configuration of each of these procedures is initialized when MVPAlab toolbox is launched. However, these procedures and their configuration parameters can be adjusted in this file to meet the required specific analysis conditions. 
 
 For example, different performance metrics can be enabled/disabled as follows:
 
@@ -68,22 +73,32 @@ cfg.classmodel.wvector   = false;
 
 ```
 
+> In section [Analysis configuration](https://github.com/dlopezg/mvpalab/wiki/Analysis-Configuration) all of these preprocessing procedures and their configuration parameters will be meticulously described.
 
+<br/>
 
-### 3. Import data and extract feature vectors:
+## 3. Import data and extract feature vectors:
+
 Once the MVPAlab toolbox is initialized and a specific analysis configured, the function `mvpalab_import(cfg)` imports and preprocess the datasets provided, according to the configuration file `cfg`. This function returns a copy of the preprocessed data `data`, which can be omitted to save memory, and the extracted feature vectors `fv`, which will be the input for the classification models. 
 
 During the feature extraction step, feature vectors are defined as a selection/combination of variables of the original dataset. Typical multivariate analyses use the raw voltage of the signal as a feature for the classification, but other characteristics, such the power envelope of the signal, can also be used as features. These feature vectors are extracted as shown in the following figure:
 
 ![feature_extraction](https://imgur.com/MmPCrHH.png)
 
-For each participant, timepoint and trial, two feature vectors (one for each condition or class) are generated, consisting of the raw potential (or any other feature such the power enve-lope) measured in all electrodes. The feature vector and data variables are cell arrays structured as follows: `[1 x subjects]`. 
-Each cell in `fv` contains a data matrix `X` with the feature vectors of individual subjects `[trials x features x timepoints]` and a logical vector `Y` including the true labels of the subject's dataset. The `data` variable contains, for each condition, a data matrix including the preprocessed dataset `[features x timepoints x trials]`.
+For each participant, time-point and trial, two feature vectors (one for each condition or class) are generated, consisting of the raw potential (or any other feature such the power envelope) measured in all electrodes. 
 
-### 4. Compute a multivariate decoding analysis:
-Next, the function `mvpalab_mvpa(cfg,fv)` computes the multivariate pattern analysis. Other functions are available for different analyses, such as: 
+* The feature vector and data variables are cell arrays structured as follows: `[1 x subjects]`.
+ 
+* Each cell in `fv` contains a data matrix `X` - `[trials x features x timepoints]` with the feature vectors of individual subjects and a logical vector `Y` including the true labels of the subject's dataset. 
 
-1. `mvpalab_mvcc(cfg,fv)` for multivariate cross-classification analysis.
-2. `mvpalab_sfilter(cfg,fv)` for frequency contribution analysis. 
+* The `data` - `[features x timepoints x trials]` variable contains, for each condition, a data matrix including the preprocessed dataset .
+
+<br/>
+
+## 4. Compute a multivariate decoding analysis:
+
+The MVPAlab Toolbox computes two main analyses: time-resolved Multivariate Pattern Analysis (TR-MVPA) and time-resolved Multivariate Cross-Classification (TR-MVCC). Different types of analyses such the Temporal Generalization, the Feature Contribution Analysis or the Frequency Contribution Analysis are derived from them.
+
+Here, the function `mvpalab_mvpa(cfg,fv)` computes the multivariate pattern analysis. Other functions such as `mvpalab_mvcc(cfg,fv)` or `mvpalab_sfilter(cfg,fv)` are available for different analyses. 
 
 These functions return the variable `result`, which includes the time-resolved decoding performance for every performance metric enabled in the configuration file. In addition, the `result` files are automatically saved in separate folders in the project directory. 
