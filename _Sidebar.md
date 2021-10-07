@@ -8,9 +8,9 @@
 * [Run MVPAlab Toolbox](https://github.com/dlopezg/mvpalab/wiki/Installation#installation-steps)
 
 ## [**Getting started**](https://github.com/dlopezg/mvpalab/wiki/Getting-Started)
-* [Prepare your data](https://github.com/dlopezg/mvpalab/wiki/Getting-Started#prepare-your-data)
+* [Prepare your data](https://github.com/dlopezg/mvpalab/wiki/Prepare-Your-Data)
 * [Graphic User Interface](https://github.com/dlopezg/mvpalab/wiki/Graphic-User-Interface)
-* [Building custom scripts](https://github.com/dlopezg/mvpalab/wiki/Getting-Started#building-custom-scripts)
+* [Building custom scripts](https://github.com/dlopezg/mvpalab/wiki/Building-custom-scripts)
 
 ## [**Analysis configuration**](https://github.com/dlopezg/mvpalab/wiki/Analysis-Configuration)
 * [Defining a configuration file](https://github.com/dlopezg/mvpalab/wiki/Analysis-Configuration#defining-a-configuration-file)
