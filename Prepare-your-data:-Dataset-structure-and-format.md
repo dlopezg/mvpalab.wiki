@@ -1,5 +1,3 @@
-# Prepare your data: Dataset structure and format
-
 MVPAlab is designed to read and work with **epoched data** from two of the most employed preprocessing toolboxes: `EEGLAB` and `FieldTrip`. For a correct operation of MVPAlab Toolbox, epoched data should be previously saved on **one independent file for each subject** using `.mat` format. EEGlab format
 `.set` is also supported. The data structure and format should remain unaltered. 
 
