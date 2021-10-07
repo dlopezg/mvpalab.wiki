@@ -75,7 +75,7 @@ Once the MVPAlab toolbox is initialized and a specific analysis configured, the 
 
 During the feature extraction step, feature vectors are defined as a selection/combination of variables of the original dataset. Typical multivariate analyses use the raw voltage of the signal as a feature for the classification, but other characteristics, such the power envelope of the signal, can also be used as features. These feature vectors are extracted as shown in the following figure:
 
-FOTO
+![feature_extraction](https://imgur.com/MmPCrHH.png)
 
 For each participant, timepoint and trial, two feature vectors (one for each condition or class) are generated, consisting of the raw potential (or any other feature such the power enve-lope) measured in all electrodes. The feature vector and data variables are cell arrays structured as follows: `[1 x subjects]`. 
 Each cell in `fv` contains a data matrix `X` with the feature vectors of individual subjects `[trials x features x timepoints]` and a logical vector `Y` including the true labels of the subject's dataset. The `data` variable contains, for each condition, a data matrix including the preprocessed dataset `[features x timepoints x trials]`.
