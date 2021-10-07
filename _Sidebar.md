@@ -2,7 +2,7 @@
 
 # Overview
 
-## [**Installation**](https://github.com/dlopezg/mvpalab/wiki/Installation)
+## Installation
 * [Compatibility and requirements](https://github.com/dlopezg/mvpalab/wiki/Installation#compatibility-and-requirements)
 * [Installation steps](https://github.com/dlopezg/mvpalab/wiki/Installation#installation-steps)
 * [Run MVPAlab Toolbox](https://github.com/dlopezg/mvpalab/wiki/Installation#installation-steps)
@@ -12,7 +12,7 @@
 * [Graphic User Interface](https://github.com/dlopezg/mvpalab/wiki/Graphic-User-Interface)
 * [Building custom scripts](https://github.com/dlopezg/mvpalab/wiki/Building-custom-scripts)
 
-## [**Analysis configuration**](https://github.com/dlopezg/mvpalab/wiki/Analysis-Configuration)
+## Analysis configuration
 * [Defining a configuration file](https://github.com/dlopezg/mvpalab/wiki/Analysis-Configuration#defining-a-configuration-file)
 * [Participants and data directories](https://github.com/dlopezg/mvpalab/wiki/Analysis-Configuration#participants-and-data-directories)
 * [Trial average](https://github.com/dlopezg/mvpalab/wiki/Analysis-Configuration#trial-average)
@@ -27,17 +27,17 @@
 * [Performance metrics](https://github.com/dlopezg/mvpalab/wiki/Analysis-Configuration#performance-metrics)
 * [Parallel computation](https://github.com/dlopezg/mvpalab/wiki/Analysis-Configuration#parallel-computation)
 
-## [**Main decoding analyses**](https://github.com/dlopezg/mvpalab/wiki/Main-Analyses)
+## Main decoding analyses
 * [Multivariate Pattern Analysis (MVPA)](https://github.com/dlopezg/mvpalab/wiki/Main-Analyses#multivariate-pattern-analysis)
 * [Multivariate Cross-Classification (MVCC)](https://github.com/dlopezg/mvpalab/wiki/Main-Analyses#multivariate-cross-classification)
 * [Temporal generalization matrix](https://github.com/dlopezg/mvpalab/wiki/Main-Analyses#temporal-generalization-matrix)
 * [Feature contribution analysis](https://github.com/dlopezg/mvpalab/wiki/Main-Analyses#feature-contribution-analysis)
 * [Frequency contribution analysis](https://github.com/dlopezg/mvpalab/wiki/Main-Analyses#frequency-contribution-analysis)
 
-## [**Statistics**](https://github.com/dlopezg/mvpalab/wiki/Statistics)
+## Statistics
 * [Cluster-based permutation test](https://github.com/dlopezg/mvpalab/wiki/Statistics#cluster-based-permutation-test)
 
-## [**Plot the results**](https://github.com/dlopezg/mvpalab/wiki/Plot-the-results)
+## Plot the results
 * [Result representation pipeline](https://github.com/dlopezg/mvpalab/wiki/Plot-the-results#result-representation-pipeline)
 
 
