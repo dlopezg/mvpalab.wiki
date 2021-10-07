@@ -65,3 +65,15 @@ Once the configuration parameters are correctly specified, the computation of th
 For the graphical representation of the results, MVPAlab also offers an intuitive plot utility that can be opened by clicking on **(28)** Open plot utility button. This tool enables users to open **(29)**, plot **(30)**, combine and compare **(31)** results of different analyses without dealing with cumbersome lines of MATLAB code. The most common configuration parameters such as **(32)** titles, **(33)** font size, **(34)** axes limits, **(35)** axes labels, or **(36)** color palettes, can be easily configured using this tool. Other parameters **(37)** such as line styles, transparencies, data smoothing or highlighting can be configured for time-resolved analysis, temporal generalization matrices, frequency contribution analyses, and others.
 
 ![GUI-result](https://imgur.com/1vQ2L2X.png)
+
+<br/><br/>
+
+# Building custom scripts:
+
+The intuitive and easy-to-use GUI is not the only way to utilize this software. For those researchers looking for flexibility and automation, MVPAlab implements several high-level functions to easily set up a custom decoding analysis. The complete analysis pipeline can be divided into five main steps and runs as follows:
+
+1. Initialize MVPAlab toolbox:
+`cfg = mvpalab_init();`
+
+1. Initialize MVPAlab toolbox:
+`cfg = mvpalab_init();`
