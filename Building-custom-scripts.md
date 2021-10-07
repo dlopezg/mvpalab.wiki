@@ -22,11 +22,18 @@ run plot_file.m
 
 ## 1. Initialize MVPAlab toolbox:
 
+```matlab
+cfg = mvpalab_init();
+```
 First, the function `mvpalab_init()` initializes the toolbox. This function returns a default configuration structure `cfg`, which consist of all the required configuration parameters for an analysis. Please see the Material and Methods section for a detailed description of each field of the configuration variable.
 
 <br/>
 
 ## 2. Run the configuration file:
+
+```matlab
+run cfg_file.m
+```
 
 For the sake of clarity and for maintaining a clean code organization, all the configuration code should be placed in an external configuration file `cfg_file.m`. This file will be executed after the toolbox initialization. Users should modify this configuration variable to set up the desired configuration for a specific decoding analysis.
 
@@ -79,6 +86,10 @@ cfg.classmodel.wvector   = false;
 
 ## 3. Import data and extract feature vectors:
 
+```matlab
+[cfg,data,fv] = mvpalab_import(cfg);
+```
+
 Once the MVPAlab toolbox is initialized and a specific analysis configured, the function `mvpalab_import(cfg)` imports and preprocess the datasets provided, according to the configuration file `cfg`. This function returns a copy of the preprocessed data `data`, which can be omitted to save memory, and the extracted feature vectors `fv`, which will be the input for the classification models. 
 
 During the feature extraction step, feature vectors are defined as a selection/combination of variables of the original dataset. Typical multivariate analyses use the raw voltage of the signal as a feature for the classification, but other characteristics, such the power envelope of the signal, can also be used as features. These feature vectors are extracted as shown in the following figure:
@@ -97,6 +108,10 @@ For each participant, time-point and trial, two feature vectors (one for each co
 
 ## 4. Compute a multivariate decoding analysis:
 
+```matlab
+[result,cfg] = mvpalab_mvpa(cfg,fv);
+```
+
 The MVPAlab Toolbox computes two main analyses: time-resolved Multivariate Pattern Analysis (TR-MVPA) and time-resolved Multivariate Cross-Classification (TR-MVCC). Different types of analyses such the Temporal Generalization, the Feature Contribution Analysis or the Frequency Contribution Analysis are derived from them.
 
 Here, the function `mvpalab_mvpa(cfg,fv)` computes the multivariate pattern analysis. Other functions such as `mvpalab_mvcc(cfg,fv)` or `mvpalab_sfilter(cfg,fv)` are available for different analyses. 
@@ -107,6 +122,10 @@ These functions return the variable `result`, which includes the time-resolved d
 <br/>
 
 ## 5. Plot the result:
+
+```matlab
+run plot_file.m
+```
 
 Finally, in addition to the graphic user interface, MVPAlab includes several plotting routines, allowing users to design customizable and ready-to-publish figures and animations. Several demo scripts for different types of analyses and result representations are included in the MVPAlab Toolbox folder. 
 
