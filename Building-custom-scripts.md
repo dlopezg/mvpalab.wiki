@@ -101,4 +101,56 @@ The MVPAlab Toolbox computes two main analyses: time-resolved Multivariate Patte
 
 Here, the function `mvpalab_mvpa(cfg,fv)` computes the multivariate pattern analysis. Other functions such as `mvpalab_mvcc(cfg,fv)` or `mvpalab_sfilter(cfg,fv)` are available for different analyses. 
 
-These functions return the variable `result`, which includes the time-resolved decoding performance for every performance metric enabled in the configuration file. In addition, the `result` files are automatically saved in separate folders in the project directory. 
+These functions return the variable `result`, which includes the time-resolved decoding performance for every performance metric enabled in the configuration file. In addition, the `result` files are automatically saved in separate folders in the project directory.
+
+
+<br/>
+
+## 5. Plot the result:
+
+Finally, in addition to the graphic user interface, MVPAlab includes several plotting routines, allowing users to design customizable and ready-to-publish figures and animations. Several demo scripts for different types of analyses and result representations are included in the MVPAlab Toolbox folder. 
+
+Here you can find an example of a basic plot file:
+
+´´´matlab
+
+% Initialize and configure plots:
+graph = mvpalab_plotinit();
+
+% Load results and and statistics if needed:
+load results/time_resolved/acc/result.mat
+load results/time_resolved/acc/stats.mat
+
+% Plot significant clusters (above and below chance):
+graph.stats.above = true;
+graph.stats.below = true;
+
+% Significant indicator:
+graph.sigh = .4;
+
+% Title:
+graph.title = 'Demo plot (statistical significance)';
+
+% Axis limits:
+graph.xlim = [-200 1500];
+graph.ylim = [.3 .95];
+
+% Axes labels and titles:
+graph.xlabel = 'Time (ms)';
+graph.ylabel = 'Classifier performance';
+graph.title = 'Demo plot (no statistical significance)';
+
+% Smooth results:
+graph.smoothdata = 1; % (1 => no smoothing)
+
+% Plot results:
+figure;
+hold on
+mvpalab_plotcr(graph,cfg,result,stats);
+
+´´´
+
+This code produces the following plot:
+
+FOTO
+ 
