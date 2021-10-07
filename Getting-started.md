@@ -72,8 +72,14 @@ For the graphical representation of the results, MVPAlab also offers an intuitiv
 
 The intuitive and easy-to-use GUI is not the only way to utilize this software. For those researchers looking for flexibility and automation, MVPAlab implements several high-level functions to easily set up a custom decoding analysis. The complete analysis pipeline can be divided into five main steps and runs as follows:
 
-1. Initialize MVPAlab toolbox:
+
+**Initialize MVPAlab toolbox: **
+
 `cfg = mvpalab_init();`
 
-1. Initialize MVPAlab toolbox:
-`cfg = mvpalab_init();`
+First, the function mvpalab_init() initializes the toolbox. This function returns a default configuration structure cfg, which consist of all the required configuration parameters for an analysis. Please see the Material and Methods section for a detailed description of each field of the configuration variable.
+
+**Run the configuration file:**
+`run cfg_file.m`
+
+For the sake of clarity and for maintaining a clean code organization, all the configuration code should be placed in an external configuration file `cfg_file.m`. This file will be executed after the toolbox initialization. Users should modify this configuration variable to set up the desired configuration for a specific decoding analysis.
