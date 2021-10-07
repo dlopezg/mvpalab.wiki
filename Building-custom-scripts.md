@@ -1,6 +1,6 @@
 The intuitive and easy-to-use GUI is not the only way to utilize this software. For those researchers looking for flexibility and automation, MVPAlab implements several high-level functions to easily set up a custom decoding analysis. The complete analysis pipeline can be divided into five main steps and runs as follows:
 
-```
+```matlab
 % [1] - Initialize MVPAlab toolbox:
 cfg = mvpalab_init();
 
