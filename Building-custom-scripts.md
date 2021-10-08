@@ -173,7 +173,7 @@ mvpalab_plotcr(graph,cfg,result,stats);
 
 This code produces the following plot:
 
-FOTO
+![plot-mvpa](https://imgur.com/XjQdgMu.png)
 
 
  
