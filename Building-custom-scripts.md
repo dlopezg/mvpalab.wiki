@@ -118,6 +118,19 @@ Here, the function `mvpalab_mvpa(cfg,fv)` computes the multivariate pattern anal
 
 These functions return the variable `result`, which includes the time-resolved decoding performance for every performance metric enabled in the configuration file. In addition, the `result` files are automatically saved in separate folders in the project directory.
 
+### 4.1 Statistical analysis
+
+To compute the statistical analysis and draw statistical inferences at the group level, one additional step should be added to the former execution pipeline:
+
+```matlab
+
+% Compute permutation test:
+[permaps,cfg] = mvpalab_permaps(cfg,fv);
+stats = mvpalab_permtest(cfg,result,permaps);
+
+```
+
+These functions implement a non-parametric cluster-based permutation test, returning the variable `stats`, which includes statistically significant clusters found in the data. Please, see Section 2.5 Cluster-based permutation testing for an exhaustive description of this test.
 
 <br/>
 
