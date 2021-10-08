@@ -129,8 +129,12 @@ run plot_file.m
 
 Finally, in addition to the graphic user interface, MVPAlab includes several plotting routines, allowing users to design customizable and ready-to-publish figures and animations. Several demo scripts for different types of analyses and result representations are included in the MVPAlab Toolbox folder. 
 
+> In section [Result representation pipelines](https://github.com/dlopezg/mvpalab/wiki/Plot-the-results) all of the following configuration parameters and functions will be meticulously described.
+
 Here you can find an example of a basic plot file:
 
+
+_**plot_file.m**_
 ```matlab
 
 % Initialize and configure plots:
@@ -168,8 +172,6 @@ hold on
 mvpalab_plotcr(graph,cfg,result,stats);
 
 ```
-
-> In section [Result representation pipelines](https://github.com/dlopezg/mvpalab/wiki/Plot-the-results) all of these configuration parameters and functions will be meticulously described.
 
 This code produces the following plot:
 
