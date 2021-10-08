@@ -10,7 +10,6 @@ The first required information that should be specified by the user is the worki
 
 ```matlab
 
-
 % Working directory:
 cfg.location = pwd;
 
@@ -33,3 +32,55 @@ cfg.study.dataFiles{1,2} = { % Condition B
 
 
 ```
+
+## Trial average
+
+If enabled, this approach randomly or sequentially averages a certain number of trials belonging to the same condition for each participant. This procedure creates supertrials and usually increases the signal-to-noise ratio (SNR) which improves the overall decoding performance and also reduces the computational load. Since reducing the number of trials per condition typically increases the variance in the decoding performance, this procedure imposes a trade-off between the increased variance/accuracy. It should be noted that increasing does not increase the decoding performance linearly.
+
+The default parameters for this procedure can be modified in the MVPAlab configuration file as follows:
+
+```matlab
+
+cfg.trialaver.flag      = true;
+cfg.trialaver.ntrials   = 5;
+cfg.trialaver.order     = 'rand';
+
+```
+
+Trial averaging can be enabled or disabled by setting the configuration variable `.flag` to true or false. The number of trials to average can be modified in `.ntrials`. Finally, the order in which the trials are selected for averaging can be modified setting the variable `.order` to `'rand'` or `'sequential'`.
+
+
+## Balanced datasets
+
+Unbalanced datasets can lead to skewed classification results. To avoid this phenomenon, the number of trials per condition should be the same. MVPAlab can be used to define strictly balanced datasets by downsampling the majority class to match the size of the minority one `cfg.classsize.match`. In addition, each class size can be set as a factor of `k`, the total number of folds in the cross-validation (CV) procedure. Thus, during CV each fold will be composed by exactly the same number of observations, avoiding any kind of bias in the results `cfg.classsize.matchkfold`.
+
+These features are disabled by default but can be enabled in the MVPAlab configuration structure as follows:
+
+```matlab
+
+cfg.classsize.match       = true;
+cfg.classsize.matchkfold  = true;
+
+```
+
+## Data normalization
+
+In machine learning, data normalization refers to the process of adjusting the range of the M/EEG raw data to a common scale without distorting differences in the ranges of values. Although classification algorithms work with raw values, normalization usually improves the efficiency and the performance of the classifiers. Four different (and excluding) data normalization methods are implemented in MVPAlab. 
+
+A commonly used normalization approach is computed within the cross-validation loop. Hence, the training and test sets are standardized as follows:
+
+
+where `μ_train` and `σ_train`  denote the mean and the standard deviation of each feature (column) of the training set. Other normalization methods implemented in MVPAlab are: z-score (`μ=0` ; `σ=1`) across time, trial or features.
+
+Data normalization method, which is disabled by default, can be modified as follows:
+
+``` matlab
+
+cfg.normdata = 4;  % 0 – Disabled
+                   % 1 – ZSCORE across features
+                   % 2 – ZSCORE across time
+                   % 3 – ZSCORE across trials
+                   % 4 – Nested in CV loop
+
+``
+
