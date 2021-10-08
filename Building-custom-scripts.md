@@ -130,7 +130,7 @@ stats = mvpalab_permtest(cfg,result,permaps);
 
 ```
 
-These functions implement a non-parametric cluster-based permutation test, returning the variable `stats`, which includes statistically significant clusters found in the data. Please, see [Cluster-based permutation test](https://github.com/dlopezg/mvpalab/wiki/Statistics#cluster-based-permutation-test) for an exhaustive description of this test.
+These functions implement a non-parametric cluster-based permutation test, returning the variable `stats`, which includes statistically significant clusters found in the data. Please, see [Cluster-based permutation test](https://github.com/dlopezg/mvpalab/wiki/Statistics#cluster-based-permutation-test) for an exhaustive description of this approach.
 
 <br/>
 
