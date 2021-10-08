@@ -13,7 +13,7 @@
 * [Building custom scripts](https://github.com/dlopezg/mvpalab/wiki/Building-custom-scripts)
     - Initialize MVPAlab toolbox
     - Run the configuration file
-    - Import data and feature extraction
+    - Import data
     - Compute a multivariate analysis
     - Statistical analysis
     - Plot the result
