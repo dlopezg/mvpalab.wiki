@@ -11,6 +11,8 @@
 * [Prepare your data](https://github.com/dlopezg/mvpalab/wiki/Prepare-your-data:-Dataset-structure-and-format)
 * [Graphic User Interface](https://github.com/dlopezg/mvpalab/wiki/Graphic-User-Interface)
 * [Building custom scripts](https://github.com/dlopezg/mvpalab/wiki/Building-custom-scripts)
+    * Initialize the toolbox
+
 
 ## Analysis configuration
 * [Defining a configuration file](https://github.com/dlopezg/mvpalab/wiki/Analysis-Configuration#defining-a-configuration-file)
