@@ -10,6 +10,10 @@
 ## Getting started
 * [Prepare your data](https://github.com/dlopezg/mvpalab/wiki/Prepare-your-data:-Dataset-structure-and-format)
 * [Graphic User Interface](https://github.com/dlopezg/mvpalab/wiki/Graphic-User-Interface)
+    - Create new study
+    - Configure the analysis
+    - Compute a multivariate analysis
+    - Plot the result
 * [Building custom scripts](https://github.com/dlopezg/mvpalab/wiki/Building-custom-scripts)
     - Initialize MVPAlab toolbox
     - Run the configuration file
