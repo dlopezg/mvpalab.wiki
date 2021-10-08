@@ -10,17 +10,16 @@
 ## Getting started
 * [Prepare your data](https://github.com/dlopezg/mvpalab/wiki/Prepare-your-data:-Dataset-structure-and-format)
 * [Graphic User Interface](https://github.com/dlopezg/mvpalab/wiki/Graphic-User-Interface)
-    - Create new study
-    - Configure the analysis
-    - Compute a multivariate analysis
-    - Plot the result
+    - [Create new study](https://github.com/dlopezg/mvpalab/wiki/Graphic-User-Interface#1-create-new-study)
+    - [Configure the analysis](https://github.com/dlopezg/mvpalab/wiki/Graphic-User-Interface#2-configure-the-analysis)
+    - [Compute a multivariate analysis](https://github.com/dlopezg/mvpalab/wiki/Graphic-User-Interface#3-compute-the-decoding-analysis)
+    - [Plot the result](https://github.com/dlopezg/mvpalab/wiki/Graphic-User-Interface#4-plot-the-result)
 * [Building custom scripts](https://github.com/dlopezg/mvpalab/wiki/Building-custom-scripts)
-    - Initialize MVPAlab toolbox
-    - Run the configuration file
-    - Import data
-    - Compute a multivariate analysis
-    - Statistical analysis
-    - Plot the result
+    - [Initialize MVPAlab toolbox](https://github.com/dlopezg/mvpalab/wiki/Building-custom-scripts#1-initialize-mvpalab-toolbox)
+    - [Run the configuration file](https://github.com/dlopezg/mvpalab/wiki/Building-custom-scripts#2-run-the-configuration-file)
+    - [Import data](https://github.com/dlopezg/mvpalab/wiki/Building-custom-scripts#3-import-data-and-extract-feature-vectors)
+    - [Compute a multivariate analysis](https://github.com/dlopezg/mvpalab/wiki/Building-custom-scripts#4-compute-a-multivariate-decoding-analysis)
+    - [Plot the result](https://github.com/dlopezg/mvpalab/wiki/Building-custom-scripts#5-plot-the-result)
 
 
 ## Analysis configuration
