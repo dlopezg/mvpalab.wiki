@@ -10,7 +10,7 @@
 ## Getting started
 * [Prepare your data](https://github.com/dlopezg/mvpalab/wiki/Prepare-your-data:-Dataset-structure-and-format)
 * [Graphic User Interface](https://github.com/dlopezg/mvpalab/wiki/Graphic-User-Interface)
-    - [Create new study](https://github.com/dlopezg/mvpalab/wiki/Graphic-User-Interface#1-create-new-study)
+    + [Create new study](https://github.com/dlopezg/mvpalab/wiki/Graphic-User-Interface#1-create-new-study)
     - [Configure the analysis](https://github.com/dlopezg/mvpalab/wiki/Graphic-User-Interface#2-configure-the-analysis)
     - [Compute a multivariate analysis](https://github.com/dlopezg/mvpalab/wiki/Graphic-User-Interface#3-compute-the-decoding-analysis)
     - [Plot the result](https://github.com/dlopezg/mvpalab/wiki/Graphic-User-Interface#4-plot-the-result)
