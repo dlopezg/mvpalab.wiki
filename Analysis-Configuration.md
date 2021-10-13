@@ -224,7 +224,7 @@ Nonetheless, nonparametric, criterion-free estimates, such as the _**Area Under 
 
 By default, MVPAlab only returns the mean accuracy, although other performance metrics can be enabled in the configuration file as follows:
 
-```matalab
+```matlab
 
 cfg.classmodel.roc       = false;
 cfg.classmodel.auc       = false;
