@@ -75,7 +75,9 @@ mvpalab_plotfeatcont(graph,cfg,wvector,result);
 
 ## Extra configuration parameters:
 
-To get the best of the MVPAlab Toolbox plotting capabilities the use of the graphic user interface is highly recommended. This is a fast, flexible and very intuitive manner to design high-quality plots. Even so, the same results can be obtained by hand coding several configuration parameters included in the `graph` configuration structure. A complete selection of the most useful configuration parameters and a short explanation is listed below:
+To get the best of the MVPAlab Toolbox plotting capabilities the use of the graphic user interface is highly recommended. This is a fast, flexible and very intuitive manner to design high-quality plots. Even so, the same results can be obtained by hand coding several configuration parameters included in the `graph` configuration structure. 
+
+A complete selection of the most useful configuration parameters and a short explanation is listed below:
 
 ```matlab
 % Time-resolved decoding analysis:
