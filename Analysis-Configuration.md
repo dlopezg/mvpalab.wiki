@@ -109,5 +109,23 @@ cfg.smoothdata.window  = 5;
 
 ```
 
+## Analysis timing
+
+By default, MVPAlab computes the time-resolved decoding analysis for each timepoint across the entire M/EEG epoch. However, the user can define a specific region of interest (time window) and a different step size as follows:
+
+```matlab
+
+cfg.tm.tpstart   = -200;
+cfg.tm.tpend     = 1500;
+cfg.tm.tpsteps   = 3;
+
+
+```
+
+This way, the temporal decoding analysis will be computed from -200ms (`.tpstart`) to 1500ms (`.tpend`) not for each timepoint but for every three (`.tpsteps`) timepoints. Note that increasing the step size decreases the processing time but also causes a reduction in the temporal resolution of the decoding results.
+
+## Dimensionality reduction
+
+
 
 
