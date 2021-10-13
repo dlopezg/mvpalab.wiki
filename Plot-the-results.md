@@ -78,9 +78,59 @@ mvpalab_plotfeatcont(graph,cfg,wvector,result);
 To get the best of the MVPAlab Toolbox plotting capabilities the use of the graphic user interface is highly recommended. This is a fast, flexible and very intuitive manner to design high-quality plots. Even so, the same results can be obtained by hand coding several configuration parameters included in the `graph` configuration structure. A complete selection of the most useful configuration parameters and a short explanation is listed below:
 
 ```matlab
-
-
-
+% Time-resolved decoding analysis:
+% --------------------------------------------------
+graph.plotmean   = true; % Plot group average
+graph.smoothdata = 5;    % Window size for smooth
+graph.stdsem     = true; % Plot STD or SEM
+graph.linestyle  = '-';  % Line style
+graph.linewidth  = 1;    % Line width
 ```
+
+```matlab
+% 2D decoding analysis (TEMPOGEN or FREQCONT):
+% --------------------------------------------------
+graph.clusterLineColor = [0 0 0]; % Cluster color.
+graph.clusterLineWidth = 1;       % Cluster width.
+graph.caxis = [.4 .9];            % Color range.
+```
+
+```matlab
+% Feature contribution analysis:
+% --------------------------------------------------
+graph.weights.type  = 'raw'; % Raw or corrected
+graph.weights.anim  = true;  % Animated/static plot
+graph.weights.speed = 0.1;   % Animation speed
+graph.weights.start = 400;   % Start time (ms) 
+graph.weights.end   = 450;   % End time (ms)
+graph.weights.sub   = 1;     % Individual subject
+```
+
+```matlab
+% Highlight significant result:
+% --------------------------------------------------
+graph.sigmode.points = true; % Points/shade plot
+graph.stats.above    = true; % Above chance clusters
+graph.stats.below    = true; % Below chance clusters
+graph.sigh           = 0.4;  % Sig. points height 
+```
+
+```matlab
+% Font, titles, labels and axes limits:
+% --------------------------------------------------
+graph.fontsize = 14;
+graph.title    = 'MVPAlab - default figure';
+graph.ylabel   = 'Classifier performance';
+graph.xlabel   = 'Time (ms)';
+graph.xlim     = [-200 1500];
+graph.ylim     = [0 1];
+```
+
+```matlab
+% Individual subject plots:
+% --------------------------------------------------
+graph.subject = 3; % Subject idx (individual plot)
+```
+
 
 
