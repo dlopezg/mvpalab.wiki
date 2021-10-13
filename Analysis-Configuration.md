@@ -231,7 +231,7 @@ cfg.classmodel.auc       = false;
 cfg.classmodel.confmat   = false;
 cfg.classmodel.precision = false;
 cfg.classmodel.recall    = false;
-cfg.classmodel.f1score   = false;
+cfg.classmodel.f1score   = true;
 
 ```
 
