@@ -31,7 +31,6 @@
 * [Data smoothing](https://github.com/dlopezg/mvpalab/wiki/Analysis-Configuration#data-smoothing)
 * [Analysis timing](https://github.com/dlopezg/mvpalab/wiki/Analysis-Configuration#analysis-timing)
 * [Dimensionality reduction](https://github.com/dlopezg/mvpalab/wiki/Analysis-Configuration#dimensionality-reduction)
-* [Analysis timing](https://github.com/dlopezg/mvpalab/wiki/Analysis-Configuration#analysis-timing)
 * [Classification model](https://github.com/dlopezg/mvpalab/wiki/Analysis-Configuration#classification-model)
 * [Cross-validation](https://github.com/dlopezg/mvpalab/wiki/Analysis-Configuration#cross-validation)
 * [Performance metrics](https://github.com/dlopezg/mvpalab/wiki/Analysis-Configuration#performance-metrics)
