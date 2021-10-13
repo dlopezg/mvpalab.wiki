@@ -83,8 +83,8 @@ A complete selection of the most useful configuration parameters and a short exp
 % Time-resolved decoding analysis:
 % --------------------------------------------------
 graph.plotmean   = true; % Plot group average
-graph.smoothdata = 5;    % Window size for smooth
-graph.stdsem     = true; % Plot STD or SEM
+graph.smoothdata = 5;    % Window size for data smoothing
+graph.stdsem     = true; % Plot Standard Deviation or Standard Error of the Mean
 graph.linestyle  = '-';  % Line style
 graph.linewidth  = 1;    % Line width
 ```
@@ -92,15 +92,15 @@ graph.linewidth  = 1;    % Line width
 ```matlab
 % 2D decoding analysis (TEMPOGEN or FREQCONT):
 % --------------------------------------------------
-graph.clusterLineColor = [0 0 0]; % Cluster color.
-graph.clusterLineWidth = 1;       % Cluster width.
+graph.clusterLineColor = [0 0 0]; % Cluster line color in RGB code.
+graph.clusterLineWidth = 1;       % Cluster line width.
 graph.caxis = [.4 .9];            % Color range.
 ```
 
 ```matlab
 % Feature contribution analysis:
 % --------------------------------------------------
-graph.weights.type  = 'raw'; % Raw or corrected
+graph.weights.type  = 'raw'; % Raw or corrected features
 graph.weights.anim  = true;  % Animated/static plot
 graph.weights.speed = 0.1;   % Animation speed
 graph.weights.start = 400;   % Start time (ms) 
@@ -114,7 +114,7 @@ graph.weights.sub   = 1;     % Individual subject
 graph.sigmode.points = true; % Points/shade plot
 graph.stats.above    = true; % Above chance clusters
 graph.stats.below    = true; % Below chance clusters
-graph.sigh           = 0.4;  % Sig. points height 
+graph.sigh           = 0.4;  % Significant points position 
 ```
 
 ```matlab
@@ -131,7 +131,7 @@ graph.ylim     = [0 1];
 ```matlab
 % Individual subject plots:
 % --------------------------------------------------
-graph.subject = 3; % Subject idx (individual plot)
+graph.subject = 3; % Subject idx (for individual plots)
 ```
 
 
