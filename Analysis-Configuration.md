@@ -208,6 +208,35 @@ If `.method = 'loo'` the number of folds is automatically updated to match the t
 
 
 
+## Performance metrics
+
+_**(1) Mean accuracy**_ is usually employed to evaluate decoding models' performance in neuroscience studies. This metric is fast, easy to compute and is defined as the number of hits over the total number of evaluated trials. By default, MVPAlab Toolbox returns the mean accuracy value as a measure of decoding performance. Nevertheless, in situations with very skewed sample distributions, this metric may generate systematic and undesired biases in the results. Other performance metrics, such as the _balanced accuracy_ have been proposed to mitigate this problem.
+
+Accuracy values can be complemented with the _**(2) confusion matrices**_, which are very useful for binary classification but even more so for multiclass scenarios. In machine learning, a confusion matrix allows the visualization of the performance of an algorithm , reporting _false positives (FP)_, _false negatives (FN)_, _true positives (TP)_, and _true negatives (TN)_. To this end, a confusion matrix reflects the predicted versus the actual classes. Rows correspond to true class and columns to predicted classes. Thus, the element `CM_(i,j)` indicates the number (or the proportion) of exemplars of class `i` classified as class `j`. 
+
+Other interesting and more informative performance metrics available in MVPAlab are derivations of the confusion matrix:
+
+* (3) _**Precision**_ `(PR=TP)⁄((TP+FP))`: proportion of trials labeled as positive that actually belong to the positive class.
+* (4) _**Recall**_ (also known as sensitivity) `(R=TP)⁄((TP+FN))`: proportion of positive trials that are retrieved by the classifier.
+* (5) _**F1-score**_ `(F1=2TP)⁄((2TP+FP+FN))`: combination of precision and recall in a single score through the harmonic mean.
+
+Nonetheless, nonparametric, criterion-free estimates, such as the _**Area Under the ROC Curve**_ (AUC), have been proved as a better measure of generalization for imbalanced datasets. This curve is used for a more rigorous examination of a model's performance. The AUC provides a way to evaluate the performance of a classification model: the larger the area, the more accurate the classification model is. This metric is one of the most suitable evaluation criteria, as it shows how well the model distinguishes between conditions, by facing the sensitivity (_True Positive Rate (TPR)_) against 1-specificity (_False Positive Rate (FPR)_)
+
+By default, MVPAlab only returns the mean accuracy, although other performance metrics can be enabled in the configuration file as follows:
+
+```matalab
+
+cfg.classmodel.roc       = false;
+cfg.classmodel.auc       = false;
+cfg.classmodel.confmat   = false;
+cfg.classmodel.precision = false;
+cfg.classmodel.recall    = false;
+cfg.classmodel.f1score   = false;
+
+```
+
+Users should be aware that enabling several performance metrics will significantly increase the computation time and memory requirements to store the results. 
+
 
 
 
