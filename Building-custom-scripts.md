@@ -182,7 +182,7 @@ graph.smoothdata = 5; % (1 => no smoothing)
 % Plot results:
 figure;
 hold on
-mvpalab_plotcr(graph,cfg,result,stats);
+mvpalab_plotdecoding(graph,cfg,result,stats);
 
 ```
 
