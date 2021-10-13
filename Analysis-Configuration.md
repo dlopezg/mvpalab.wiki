@@ -69,8 +69,9 @@ In machine learning, data normalization refers to the process of adjusting the r
 
 A commonly used normalization approach is computed within the cross-validation loop. Hence, the training and test sets are standardized as follows:
 
-X_train = (X_train - μ_train) / σ_train
-X_test = (X_test - μ_train) / σ_train
+`X_train` = (`X_train` - `μ_train`) / `σ_train`
+<br/>
+`X_test` = (`X_test` - `μ_train`) / `σ_train`
 
 
 where `μ_train` and `σ_train`  denote the mean and the standard deviation of each feature (column) of the training set. Other normalization methods implemented in MVPAlab are: z-score (`μ=0` ; `σ=1`) across time, trial or features.
