@@ -129,7 +129,7 @@ This way, the temporal decoding analysis will be computed from -200ms (`.tpstart
 
 In machine learning, dimension reduction techniques are a common practice to reduce the number of variables in high-dimensional datasets. During this process, the features contributing more significantly to the variance of the original dataset are automatically selected. In other words, most of the information contained in the original dataset can be represented using only the most discriminative features. As a result, dimensionality reduction facilitates, among others, classification, visualization, and compression of high-dimensional data.
 
-There are different dimensionality reduction approaches but Principal Component Analysis (PCA) is probably the most popular multivariate statistical technique used in almost all scientific disciplines, including neuroscience. PCA in particular is a linear transformation of the original dataset in an orthogonal coordinate system in which axis coordinates (principal components) correspond to the directions of highest variance sorted by importance.
+There are different dimensionality reduction approaches but **_Principal Component Analysis_** (PCA) is probably the most popular multivariate statistical technique used in almost all scientific disciplines, including neuroscience. PCA in particular is a linear transformation of the original dataset in an orthogonal coordinate system in which axis coordinates (principal components) correspond to the directions of highest variance sorted by importance.
 
 To maintain the model's performance as fair and unbiased as possible, PCA is computed only for training sets `X_training`, independently for each fold inside the cross-validation procedure. Once PCA for the corresponding training set is computed and the model is trained, the exact same transformation is applied to the test set `X_test` (including centering, `μ_training`). In other words, the test set is projected onto the reduced feature space obtained during the training stage.
 
@@ -147,9 +147,9 @@ cfg.dimred.ncomp   = 5;
 
 ## Classification model
 
-Classification algorithms are the cornerstone of decoding analyses. These mathematical models play the central role in multivariate analyses: detect subtle changes in patterns in the data that are usually not detected using less sensitive approaches. Different classification algorithms have been used to achieve this goal, from probabilistic-based models such as Discriminant Analyses (DA), Logistic Regressions (LR) or Naïve Bayes (NB) to supervised learning algorithms such Support Vector Machine (SVM).
+Classification algorithms are the cornerstone of decoding analyses. These mathematical models play the central role in multivariate analyses: detect subtle changes in patterns in the data that are usually not detected using less sensitive approaches. Different classification algorithms have been used to achieve this goal, from probabilistic-based models such as _Discriminant Analyses_ (DA), _Logistic Regressions_ (LR) or _Naïve Bayes_ (NB) to supervised learning algorithms such _Support Vector Machine_ (SVM).
 
-For the time being, `MVPAlab Toolbox` implements two of the most commonly employed models in the neuroscience literature, Support Vector Machines and Discriminant Analysis in their linear and non-linear variants. 
+For the time being, `MVPAlab Toolbox` implements two of the most commonly employed models in the neuroscience literature, **_Support Vector Machines_** and **_Discriminant Analysis_** in their linear and non-linear variants. 
 
 The classification model employed for the decoding analysis can be specified in the configuration file as follows:
 
