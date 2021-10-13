@@ -47,7 +47,10 @@
 * [Cluster-based permutation test](https://github.com/dlopezg/mvpalab/wiki/Statistics#cluster-based-permutation-test)
 
 ## Plot the results
-* [Result representation pipeline](https://github.com/dlopezg/mvpalab/wiki/Plot-the-results#result-representation-pipeline)
+* [Result representation pipeline](https://github.com/dlopezg/mvpalab/wiki/Plot-the-results)
+    - [Result representation pipeline](https://github.com/dlopezg/mvpalab/wiki/Plot-the-results#result-representation-pipeline)
+    - [High-level plotting functions](https://github.com/dlopezg/mvpalab/wiki/Plot-the-results#high-level-plotting-functions)
+    - [Extra configuration parameters](https://github.com/dlopezg/mvpalab/wiki/Plot-the-results#extra-configuration-parameters)
 
 
 ***
