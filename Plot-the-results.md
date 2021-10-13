@@ -58,6 +58,8 @@ mvpalab_plotdecoding(graph,cfg,result,stats);
 
 The variable `stats` is optional and contains, among others, the statistically significant clusters. If this variable is not omitted, significant results will be highlighted in the resulting figure.
 
+## High-level plotting functions:
+
 Several plotting functions are available for different types of analysis:
 
 ```matlab
