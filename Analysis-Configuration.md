@@ -212,7 +212,7 @@ If `.method = 'loo'` the number of folds is automatically updated to match the t
 
 _**(1) Mean accuracy**_ is usually employed to evaluate decoding models' performance in neuroscience studies. This metric is fast, easy to compute and is defined as the number of hits over the total number of evaluated trials. By default, MVPAlab Toolbox returns the mean accuracy value as a measure of decoding performance. Nevertheless, in situations with very skewed sample distributions, this metric may generate systematic and undesired biases in the results. Other performance metrics, such as the _balanced accuracy_ have been proposed to mitigate this problem.
 
-Accuracy values can be complemented with the _**(2) confusion matrices**_, which are very useful for binary classification but even more so for multiclass scenarios. In machine learning, a confusion matrix allows the visualization of the performance of an algorithm , reporting _false positives (FP)_, _false negatives (FN)_, _true positives (TP)_, and _true negatives (TN)_. To this end, a confusion matrix reflects the predicted versus the actual classes. Rows correspond to true class and columns to predicted classes. Thus, the element `CM_(i,j)` indicates the number (or the proportion) of exemplars of class `i` classified as class `j`. 
+Accuracy values can be complemented with the _**(2) confusion matrices**_, which are very useful for binary classification but even more so for multiclass scenarios. In machine learning, a confusion matrix allows the visualization of the performance of an algorithm , reporting _false positives (FP)_, _false negatives (FN)_, _true positives (TP)_, and _true negatives (TN)_. To this end, a confusion matrix reflects the predicted versus the actual classes. Rows correspond to true class and columns to predicted classes. Thus, the element `CM(i,j)` indicates the number (or the proportion) of exemplars of class `i` classified as class `j`. 
 
 Other interesting and more informative performance metrics available in MVPAlab are derivations of the confusion matrix:
 
@@ -236,6 +236,19 @@ cfg.classmodel.f1score   = true;
 ```
 
 Users should be aware that enabling several performance metrics will significantly increase the computation time and memory requirements to store the results. 
+
+
+
+## Parallel computation
+
+The MVPAlab Toolbox is adapted and optimized for parallel computation. If the `Parallel Computing Toolbox` (MATLAB) is installed and available, MVPAlab can compute several timepoints simultaneously. Therefore, the computational load is distributed among the different CPU cores, significantly decreasing the processing time. This feature becomes critical specially when the user is dealing with large datasets and needs to compute several thousand of permutation-based analyses. Parallel computation is disabled by default but can be enabled in the MVPAlab configuration file as follows:
+
+```matlab
+
+cfg.classmodel.parcomp  = true;
+
+```
+
 
 
 
