@@ -4,6 +4,8 @@ In order to draw statistical inferences at the group level, MVPAlab implements a
 
 Using a combined permutation and bootstrapping technique, the null distribution of the empirical decoding accuracy is obtained. By default, at the single-subject level, 100 randomly permuted accuracy maps are generated. Then, one of the previously calculated accuracy maps for each participant is randomly drawn. This selection is group-averaged and the procedure is repeated `10^5` times, generating `10^5` permuted group accuracy maps. Next, for each timepoint, the chance distribution of accuracy values is estimated. The above and below chance thresholds are determined (99.9th percentile of the right and left-tailed area of the distribution), which correspond to a very low probability of obtaining significant results by chance:
 
+![MVPAlab-stats](https://imgur.com/Z7k3WGP.png)
+
 Then, clusters of time-points exceeding the previously calculated threshold in all the `10^5` permuted accuracy maps are collected, generating the normalized null distribution of cluster sizes. Finally, a correction for multiple comparisons (_False Discovery Rate (FDR)_) is applied at a cluster level to obtain the smallest cluster size to be considered significant.
 
 Two different functions coded the beforementioned pipeline:
