@@ -124,7 +124,32 @@ cfg.tm.tpsteps   = 3;
 
 This way, the temporal decoding analysis will be computed from -200ms (`.tpstart`) to 1500ms (`.tpend`) not for each timepoint but for every three (`.tpsteps`) timepoints. Note that increasing the step size decreases the processing time but also causes a reduction in the temporal resolution of the decoding results.
 
+
 ## Dimensionality reduction
+
+In machine learning, dimension reduction techniques are a common practice to reduce the number of variables in high-dimensional datasets. During this process, the features contributing more significantly to the variance of the original dataset are automatically selected. In other words, most of the information contained in the original dataset can be represented using only the most discriminative features. As a result, dimensionality reduction facilitates, among others, classification, visualization, and compression of high-dimensional data.
+
+There are different dimensionality reduction approaches but Principal Component Analysis (PCA) is probably the most popular multivariate statistical technique used in almost all scientific disciplines, including neuroscience. PCA in particular is a linear transformation of the original dataset in an orthogonal coordinate system in which axis coordinates (principal components) correspond to the directions of highest variance sorted by importance.
+
+To maintain the model's performance as fair and unbiased as possible, PCA is computed only for training sets `X_training`, independently for each fold inside the cross-validation procedure. Once PCA for the corresponding training set is computed and the model is trained, the exact same transformation is applied to the test set `X_test` (including centering, `μ_training`). In other words, the test set is projected onto the reduced feature space obtained during the training stage.
+
+However, dimensionality reduction techniques such PCA endorse a trade-off between the benefits of dimension reduction (reduced training time, reduced redundant data and im-proved accuracy) and the interpretation of the results when electrodes are used as features. When PCA is computed, the data is projected from the sensor space onto the reduced PCA features space. This linear transformation implies an intrinsic loss of spatial information, which means that, for example, we cannot directly analyze which electrodes are contributing more to decoding performance.
+
+The default parameters for this procedure can be modified in the MVPAlab configuration file as follows:
+
+```matlab
+
+cfg.dimred.flag    = true;
+cfg.dimred.method  = 'pca'; 
+cfg.dimred.ncomp   = 5;
+
+```
+
+
+
+
+
+
 
 
 
