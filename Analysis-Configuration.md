@@ -153,7 +153,7 @@ For the time being, `MVPAlab Toolbox` implements two of the most commonly employ
 
 The classification model employed for the decoding analysis can be specified in the configuration file as follows:
 
-```matalab
+```matlab
 
 cfg.classmodel.method = 'svm';
 cfg.classmodel.method = 'da';
@@ -164,7 +164,7 @@ cfg.classmodel.method = 'da';
 
 MVPAlab uses `linear` SVM classifiers for decoding analysis by default, but other kernel functions for non-linear classification can be specified in the MVPAlab configuration file as follows:
 
-```matalab
+```matlab
 
 cfg.classmodel.kernel = 'linear';
 cfg.classmodel.kernel = 'gaussian';
@@ -175,8 +175,7 @@ cfg.classmodel.kernel = 'polynomial';
 
 When enabled, Linear Discriminant analysis is configured by default in MVPAlab Toolbox but, as for SVM, this kernel function can be modified in the configuration file as follows: 
 
-```matalab
-
+```matlab
 cfg.classmodel.kernel = 'quadratic';
 
 ```
