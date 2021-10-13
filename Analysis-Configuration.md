@@ -191,7 +191,7 @@ cfg.classmodel.kernel = 'quadratic';
 
 In prediction models, cross-validation techniques are used to estimate how well the classification algorithm generalizes to unknow data. Two popular approaches for evaluating the performance of a classification model on a specific data set are `k-fold` and `leave-one-out` cross validation. 
 
-In general, these techniques randomly split the original dataset into two different subsets, the training set `X_training`: `1-1⁄K` percent of the exemplars, and the test set `X_test: 1⁄K` percent of the exemplars. This procedure is repeated `K` times (folds), selecting different and disjoint subsets for each iteration. Thus, for each fold, the classification model is trained for the training set and evaluated using exemplars belonging to the test set. The final classification performance value for a single timepoint is the mean performance value for all iterations.
+In general, these techniques randomly split the original dataset into two different subsets, the training set `X_training: 1-1⁄K` percent of the exemplars, and the test set `X_test: 1⁄K` percent of the exemplars. This procedure is repeated `K` times (folds), selecting different and disjoint subsets for each iteration. Thus, for each fold, the classification model is trained for the training set and evaluated using exemplars belonging to the test set. The final classification performance value for a single timepoint is the mean performance value for all iterations.
 
 When `K` and the total number of exemplars (instances) are equal, this procedure is called `leave-one-out` cross-validation. Here, the classification model is trained with all but one of the exemplars and evaluated with the remaining exemplar. By definition, this approach is computationally demanding and time consuming for large datasets, and for that reason is usually employed only with small sets of data. 
 
@@ -204,7 +204,7 @@ cfg.cv.nfolds  = 5;
 
 ```
 
-If (`.method = 'loo'`) the number of folds is automatically updated to match the total number of exemplars for each participant. 
+If `.method = 'loo'` the number of folds is automatically updated to match the total number of exemplars for each participant. 
 
 
 
