@@ -145,6 +145,41 @@ cfg.dimred.ncomp   = 5;
 
 ```
 
+## Classification model
+
+Classification algorithms are the cornerstone of decoding analyses. These mathematical models play the central role in multivariate analyses: detect subtle changes in patterns in the data that are usually not detected using less sensitive approaches. Different classification algorithms have been used to achieve this goal, from probabilistic-based models such as Discriminant Analyses (DA), Logistic Regressions (LR) or Naïve Bayes (NB) to supervised learning algorithms such Support Vector Machine (SVM).
+
+For the time being, `MVPAlab Toolbox` implements two of the most commonly employed models in the neuroscience literature, Support Vector Machines and Discriminant Analysis in their linear and non-linear variants. 
+
+The classification model employed for the decoding analysis can be specified in the configuration file as follows:
+
+```matalab
+
+cfg.classmodel.method = 'svm';
+cfg.classmodel.method = 'da';
+
+```
+
+> Both classification approaches are based on MATLAB built-in libraries for support vector machines and discriminant analyses. Please see MATLAB documentation of `fitcsvm` and `fitcdiscr` functions for further details.
+
+MVPAlab uses `linear` SVM classifiers for decoding analysis by default, but other kernel functions for non-linear classification can be specified in the MVPAlab configuration file as follows:
+
+```matalab
+
+cfg.classmodel.kernel = 'linear';
+cfg.classmodel.kernel = 'gaussian';
+cfg.classmodel.kernel = 'rbf';
+cfg.classmodel.kernel = 'polynomial';
+
+```
+
+When enabled, Linear Discriminant analysis is configured by default in MVPAlab Toolbox but, as for SVM, this kernel function can be modified in the configuration file as follows: 
+
+```matalab
+
+cfg.classmodel.kernel = 'quadratic';
+
+```
 
 
 
