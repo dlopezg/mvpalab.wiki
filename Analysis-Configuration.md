@@ -151,6 +151,8 @@ Classification algorithms are the cornerstone of decoding analyses. These mathem
 
 For the time being, `MVPAlab Toolbox` implements two of the most commonly employed models in the neuroscience literature, **_Support Vector Machines_** and **_Discriminant Analysis_** in their linear and non-linear variants. 
 
+![MVPAlab-models](https://imgur.com/Jboip3d.png)
+
 The classification model employed for the decoding analysis can be specified in the configuration file as follows:
 
 ```matlab
