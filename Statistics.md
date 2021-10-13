@@ -6,19 +6,6 @@ Using a combined permutation and bootstrapping technique, the null distribution 
 
 Then, clusters of time-points exceeding the previously calculated threshold in all the `10^5` permuted accuracy maps are collected, generating the normalized null distribution of cluster sizes. Finally, a correction for multiple comparisons (_False Discovery Rate (FDR)_) is applied at a cluster level to obtain the smallest cluster size to be considered significant.
 
-The default parameters for this analysis can be modified in the MVPAlab configuration file as follows: 
-
-```matlab
-
-cfg.stats.nper   = 100;
-cfg.stats.nperg  = 1e5;
-cfg.stats.pgroup = 99.9;
-cfg.stats.pclust = 99.9;
-
-cfg.stats.shownulldis = true;
-
-```
-
 Two different functions coded the beforementioned pipeline:
 
 ```matlab
@@ -31,12 +18,25 @@ stats = mvpalab_permtest(cfg,result,permaps);
 
 ```
 
-First, the function `mvpalab_permaps()` computes the required permuted accuracy maps for each subject, randomly shuffling the original class labels. Then, _mvpalab_permtest()_ generates the null distributions, determines the significance thresholds, collects significant clusters, computes cluster size distributions and corrects for multiple comparisons (FDR) to obtain the smallest cluster size to be considered significant. The variable `stat` is returned containing, among others, below and above chance significant clusters:
+First, the function `mvpalab_permaps()` computes the required permuted accuracy maps for each subject, randomly shuffling the original class labels. Then, `mvpalab_permtest()` generates the null distributions, determines the significance thresholds, collects significant clusters, computes cluster size distributions and corrects for multiple comparisons (FDR) to obtain the smallest cluster size to be considered significant. The variable `stat` is returned containing, among others, below and above chance significant clusters:
 
 ```matlab
 
 stats.clusters.sig   % Above chance clusters 
 stats.clusters_.sig  % Below chance clusters
+
+```
+
+The default parameters for this analysis can be modified in the MVPAlab configuration file as follows: 
+
+```matlab
+
+cfg.stats.nper   = 100;
+cfg.stats.nperg  = 1e5;
+cfg.stats.pgroup = 99.9;
+cfg.stats.pclust = 99.9;
+
+cfg.stats.shownulldis = true;
 
 ```
 
