@@ -82,5 +82,8 @@ cfg.normdata = 4;  % 0 – Disabled
                    % 3 – ZSCORE across trials
                    % 4 – Nested in CV loop
 
-``
+```
+
+## Data smoothing
+
 
