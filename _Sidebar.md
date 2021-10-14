@@ -53,7 +53,7 @@
     - [Extra configuration parameters](https://github.com/dlopezg/mvpalab/wiki/Plot-the-results#extra-configuration-parameters)
 
 ## Demos
-* [Demo dataset](https://github.com/dlopezg/mvpalab/wiki/Demo-data)
+* [Sample EEG dataset](https://github.com/dlopezg/mvpalab/wiki/Demo-data)
 * [Multivariate Pattern Analysis (MVPA)](https://github.com/dlopezg/mvpalab/wiki/Demo-MVPA)
     - [mvpa_demo.m](https://github.com/dlopezg/mvpalab/wiki/Demo-MVPA#mvpa-demo-m)
     - [cfg_file.m](https://github.com/dlopezg/mvpalab/wiki/Demo-MVPA#cfg-file-m)
