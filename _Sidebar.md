@@ -52,6 +52,12 @@
     - [High-level plotting functions](https://github.com/dlopezg/mvpalab/wiki/Plot-the-results#high-level-plotting-functions)
     - [Extra configuration parameters](https://github.com/dlopezg/mvpalab/wiki/Plot-the-results#extra-configuration-parameters)
 
+## Demos
+* [Multivariate Pattern Analysis (MVPA)](https://github.com/dlopezg/mvpalab/wiki/Demo-MVPA)
+    - [mvpa_demo.m](https://github.com/dlopezg/mvpalab/wiki/Demo-MVPA#mvpa-demo-m)
+    - [cfg_file.m](https://github.com/dlopezg/mvpalab/wiki/Demo-MVPA#cfg-file-m)
+    - [cfg_file_advanced.m](https://github.com/dlopezg/mvpalab/wiki/Demo-MVPA#demo-mvpa-configuration-file)
+    - [mvpa_plot.m](https://github.com/dlopezg/mvpalab/wiki/Demo-MVPA#demo-mvpa-configuration-file)
 
 ***
 ![logo](https://imgur.com/0h1R0nN.png)
