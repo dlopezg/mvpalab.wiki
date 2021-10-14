@@ -50,6 +50,8 @@ cfg.sf.order = 1408;
 
 > Please see [[1](https://doi.org/10.1016/j.neuron.2019.02.039),[2](https://doi.org/10.3389/fpsyg.2011.00365)] for a deeper understanding of how brain signals can be affected by filtering processes.
 
+
+## Frequency contribution analysis: Computation pipeline
 The complete sliding filter analysis pipeline is coded in both `mvpalab_import(cfg)` and `mvpalab_sfilter(cfg)` functions: 
 
 
