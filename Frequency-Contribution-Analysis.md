@@ -62,19 +62,82 @@ cfg.sf.order = 1408;
 > Please see [[1](https://doi.org/10.1016/j.neuron.2019.02.039),[2](https://doi.org/10.3389/fpsyg.2011.00365)] for a deeper understanding of how brain signals can be affected by filtering processes.
 
 
-## Demo script:
-The complete sliding filter analysis pipeline is coded in both `mvpalab_import(cfg)` and `mvpalab_sfilter(cfg)` functions: 
+## Demo scripts:
+The complete sliding filter analysis pipeline is coded in the following main script:: 
 
 ```matlab
 
-% Import and filter the dataset:
+%% MVPAlab TOOLBOX - (sfmvpa_demo.m)
+% -------------------------------------------------------------------------
+% Brain, Mind and Behavioral Research Center - University of Granada.
+% Contact: dlopez@ugr.es
+% -------------------------------------------------------------------------
+
+clear; clc; 
+ 
+% Initialize project and run configuration file:
+cfg = mvpalab_init();
+run cfg_file; % cfg_file_advanced for advanced configuration.
+
+% Load data, generate conditions and feature extraction:
 cfg = mvpalab_import(cfg);
 
 % Compute sliding filter analysis:
 [cfg,diffMap,stats] = mvpalab_sfilter(cfg);
 
+% Save cfg file:
+mvpalab_savecfg(cfg);
+
+% Plot the results:
+run sf_plot;
+
 ```
 
+Here you can find a basic configuration file for the former analysis:
+
+```matlab
+
+%% Basic configuration file for MVPA analysis - Folder and data files:
+
+cfg.analysis = 'MVPA';
+cfg.location = pwd;
+
+% Condition indentifiers:
+cfg.study.conditionIdentifier{1,1} = 'condition_a';
+cfg.study.conditionIdentifier{1,2} = 'condition_b';
+
+% Data paths:
+cfg.study.dataPaths{1,1} = 'C:\Users\Cimcyc\Desktop\data\condition_a\';
+cfg.study.dataPaths{1,2} = 'C:\Users\Cimcyc\Desktop\data\condition_b\';
+
+% Data files:
+cfg.study.dataFiles{1,1} = {'1.mat','2.mat','3.mat'};
+cfg.study.dataFiles{1,2} = {'1.mat','2.mat','3.mat'};
+
+% Enable permutation analysis:
+cfg.stats.flag = true;
+
+% Sliding filter analysis configuration:
+cfg.sf.flag = 1;
+cfg.sf.filesLocation = [cfg.location filesep 'filtered_datasets'];
+cfg.sf.metric = 'acc'; % (acc = mean ccuracy, auc = are under the curve)
+
+% Frequency limits:
+cfg.sf.lfreq = 0;   % Analysis inferior limit (Hz).
+cfg.sf.hfreq = 20;  % Analysis superior limit (Hz).
+
+% Filter design:
+cfg.sf.ftype = 'bandstop';      % Filter type.
+cfg.sf.wtype = 'blackman';      % Window type.
+cfg.sf.bw    = 2;               % Filter bandwidth (Hz).
+cfg.sf.hbw   = cfg.sf.bw/2;     % Halfband width (Hz).
+cfg.sf.order = 2408;            % Filter order.
+
+% Frequency steps:
+cfg.sf.fspac = 'log';  % Linear or logarithmic (lin/log.)
+cfg.sf.nfreq = 32;     % Number of steps - log (Hz).
+
+```
 
 Due to the elevated RAM requirements of this analysis, the import function stores each filtered versions of the original dataset in a specific folder of your hard drive for each participant individually. The user should consider using an external hard drive for this high-demand analysis.
 
