@@ -5,7 +5,7 @@ The classic time-resolved multivariate analysis is now computed for each filtere
 
 Accordingly, if the classification performance at any given point is higher for the original signal compared to the filtered-out version, then the removed frequency band contains relevant information used by the classification algorithms to discriminate between conditions. This procedure is illustrated in the following figure:
 
-
+![mvpalab-sf](https://imgur.com/eUPihVA.png)
  
 By definition, this analysis can be computed in a time-resolved manner (without temporal generalization) and using only the mean accuracy or the AUC as performance metric.
 
@@ -31,7 +31,10 @@ cfg.sf.nfreq  = 40;
 
 Each of these frequency bands can be linear (`.fspac = 'lin'`) or logarithmically (`.fspac = 'log'`) spaced as shown in the following figure:
 
- 
+
+![mvpalab-filters](https://imgur.com/SmZv0SB.png)
+
+
 On the one hand, if the frequency bands are linearly spaced, the frequency resolution is equally distributed across the entire spectrum. On the other hand, a higher frequency resolution is found in the low part of the spectrum if the frequency bands are logarithmically spaced. This is especially interesting for investigations focusing in the study of the lower part of the M/EEG spectrum (α,β and θ frequency bands).
 
 The filter design parameters such as filter type (`.ftype`), filter bandwidth (`.bandwidth`), window type (`.wtype`), filter order (`.order`), and others, can also be tuned in the configuration file as follows:
@@ -54,4 +57,19 @@ cfg.sf.order = 1408;
 ## Frequency contribution analysis: Computation pipeline
 The complete sliding filter analysis pipeline is coded in both `mvpalab_import(cfg)` and `mvpalab_sfilter(cfg)` functions: 
 
+```matlab
 
+% Import and filter the dataset:
+cfg = mvpalab_import(cfg);
+
+% Compute sliding filter analysis:
+[cfg,diffMap,stats] = mvpalab_sfilter(cfg);
+
+```
+
+
+Due to the elevated RAM requirements of this analysis, the import function stores each filtered versions of the original dataset in a specific folder of your hard drive for each participant individually. The user should consider using an external hard drive for this high-demand analysis.
+
+Then, as explained before, the function `mvpalab_sfilter()` computes and compares the decoding performance of different metrics between the original dataset and each filtered version, returning a difference map structure `diffMap`. The result matrices `[freqs x timepoints x subjects]` for specific performance metrics can be extracted using dot notation (e.g. `diffMap.auc`). Only the mean accuracy and the area under the curve are implemented for this analysis. 
+
+Additionally, if enabled, this function also implements the statistical permutation analysis, returning the `stats` variable, which includes the statistically significant clusters.
