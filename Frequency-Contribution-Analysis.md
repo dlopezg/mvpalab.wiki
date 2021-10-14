@@ -151,6 +151,7 @@ cfg.sf.nfreq = 32;     % Number of steps - log (Hz).
 
 And finally, the following script generate a graphic representation of the result:
 
+**_sf_plot.m_**
 ```matlab
 % Initialize and configure plots
 graph = mvpalab_plotinit();
