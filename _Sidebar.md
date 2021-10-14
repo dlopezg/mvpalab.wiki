@@ -52,7 +52,7 @@
     - [High-level plotting functions](https://github.com/dlopezg/mvpalab/wiki/Plot-the-results#high-level-plotting-functions)
     - [Extra configuration parameters](https://github.com/dlopezg/mvpalab/wiki/Plot-the-results#extra-configuration-parameters)
 
-## Demo scripts
+## Demo scripts and data
 * [Sample EEG dataset](https://github.com/dlopezg/mvpalab/wiki/Demo-data)
 * [Multivariate Pattern Analysis (MVPA)](https://github.com/dlopezg/mvpalab/wiki/Demo-MVPA)
     - [mvpa_demo.m](https://github.com/dlopezg/mvpalab/wiki/Demo-MVPA#mvpa-demo-m)
