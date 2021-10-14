@@ -5,8 +5,13 @@ The classic time-resolved multivariate analysis is now computed for each filtere
 
 Accordingly, if the classification performance at any given point is higher for the original signal compared to the filtered-out version, then the removed frequency band contains relevant information used by the classification algorithms to discriminate between conditions. This procedure is illustrated in the following figure:
 
+<br/><br/>
+
 ![mvpalab-sf](https://imgur.com/eUPihVA.png)
- 
+> **Figure 1. Sliding filter analysis diagram.** This analysis compares in a time-resolved way the classification performance between the original dataset and a filtered-out version in which a certain frequency band has been removed. This procedure is repeated for each frequency band (step) returning a classification performance difference map which indicates how each frequency band contributes to the classification performance.
+
+<br/><br/>
+
 By definition, this analysis can be computed in a time-resolved manner (without temporal generalization) and using only the mean accuracy or the AUC as performance metric.
 
 ## Configuration:
@@ -31,9 +36,12 @@ cfg.sf.nfreq  = 40;
 
 Each of these frequency bands can be linear (`.fspac = 'lin'`) or logarithmically (`.fspac = 'log'`) spaced as shown in the following figure:
 
+<br/><br/>
 
 ![mvpalab-filters](https://imgur.com/SmZv0SB.png)
+> **Figure 10. Removed frequencies:** magnitude response for both linear and logarithmically spaced band-stop sliding filters. 60 frequency bands, 1408 filter order, Blackman window, 2Hz overlapped bandwidth. 
 
+<br/><br/>
 
 On the one hand, if the frequency bands are linearly spaced, the frequency resolution is equally distributed across the entire spectrum. On the other hand, a higher frequency resolution is found in the low part of the spectrum if the frequency bands are logarithmically spaced. This is especially interesting for investigations focusing in the study of the lower part of the M/EEG spectrum (α,β and θ frequency bands).
 
