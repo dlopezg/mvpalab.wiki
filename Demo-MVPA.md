@@ -1,5 +1,9 @@
-## mvpa_demo.m
+## Main script
 
+The following MATLAB code computes a basic decoding analysis. To compute the _temporal generalization matrix_, the `cfg.classmodel.tempgen` parameter should be enabled in the configuration file.
+
+
+_**mvpa_demo.m**_
 ```matlab
 
 %% MVPAlab TOOLBOX - (mvpa_demo.m)
@@ -8,31 +12,34 @@
 % Contact: dlopez@ugr.es
 % -------------------------------------------------------------------------
 
-% Initialize project and run configuration file:
+% 1. Initialize project and run configuration file:
 cfg = mvpalab_init();
 run cfg_file; % cfg_file_advanced for advanced configuration.
 
-% Load data, generate conditions and feature extraction:
+% 2. Load data, generate conditions and feature extraction:
 [cfg,data,fv] = mvpalab_import(cfg);
 
-% Compute MVPA analysis:
+% 3. Compute MVPA analysis:
 [result,cfg] = mvpalab_mvpa(cfg,fv);
 
-% Compute permutation maps and run statistical analysis:
+% 4. Compute permutation maps and run statistical analysis:
 % (OPTIONAL)
 [permaps,cfg] = mvpalab_permaps(cfg,fv);
 stats = mvpalab_permtest(cfg,result,permaps);
 
-% Save cfg file:
+% 5. Save cfg file:
 mvpalab_savecfg(cfg);
 
-% Plot the results:
+% 6. Plot the results:
 run mvpa_plot;
 
 ```
 
-## mvpa_plot.m
+## Plotting scripts
 
+Time-resolved decoding analysis (no statistical significance):
+
+_**mvpa_plot.m**_
 ```matlab
 
 %% Mean accuracy plot (no statistical significance)
@@ -66,6 +73,9 @@ mvpalab_plotdecoding(graph,cfg,result);
 
 ```
 
+Time-resolved decoding analysis (highlight significant time windows):
+
+_**mvpa_plot.m**_
 ```matlab
 
 %% Mean accuracy plot (statistical significance)
@@ -109,8 +119,9 @@ mvpalab_plotdecoding(graph,cfg,result,stats);
 
 
 
-## cfg_file.m
+## Configuration scripts
 
+_**cfg_file.m**_
 ```matlab
 
 %% Basic configuration file for MVPA analysis
@@ -136,8 +147,18 @@ cfg.study.dataFiles{1,2} = {'1.mat','2.mat','3.mat'};
 
 ```
 
-## cfg_file_advanced.m
+To compute the temporal generalization matrix, the following line should be added to the configuration file:
 
+```matlab
+
+cfg.classmodel.tempgen = true;
+
+```
+
+
+Use the following template for advanced configurations of the decoding analysis:
+
+_**cfg_file_advanced.m**_
 ```matlab
 
 %% Advanced configuration file for MVPA analysis
