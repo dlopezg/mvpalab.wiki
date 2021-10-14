@@ -65,6 +65,8 @@ cfg.sf.order = 1408;
 ## Demo scripts:
 The complete sliding filter analysis pipeline is coded in the following main script:: 
 
+
+**_sfmvpa_demo.m_**
 ```matlab
 
 %% MVPAlab TOOLBOX - (sfmvpa_demo.m)
@@ -93,8 +95,16 @@ run sf_plot;
 
 ```
 
+Due to the elevated RAM requirements of this analysis, the import function stores each filtered versions of the original dataset in a specific folder of your hard drive for each participant individually. The user should consider using an external hard drive for this high-demand analysis.
+
+Then, as explained before, the function `mvpalab_sfilter()` computes and compares the decoding performance of different metrics between the original dataset and each filtered version, returning a difference map structure `diffMap`. The result matrices `[freqs x timepoints x subjects]` for specific performance metrics can be extracted using dot notation (e.g. `diffMap.auc`). Only the mean accuracy and the area under the curve are implemented for this analysis. 
+
+Additionally, if enabled, this function also implements the statistical permutation analysis, returning the `stats` variable, which includes the statistically significant clusters.
+
+
 Here you can find a basic configuration file for the former analysis:
 
+**_cfg_file.m_**
 ```matlab
 
 %% Basic configuration file for MVPA analysis - Folder and data files:
@@ -139,8 +149,29 @@ cfg.sf.nfreq = 32;     % Number of steps - log (Hz).
 
 ```
 
-Due to the elevated RAM requirements of this analysis, the import function stores each filtered versions of the original dataset in a specific folder of your hard drive for each participant individually. The user should consider using an external hard drive for this high-demand analysis.
+And finally, the following script generate a graphic representation of the result:
 
-Then, as explained before, the function `mvpalab_sfilter()` computes and compares the decoding performance of different metrics between the original dataset and each filtered version, returning a difference map structure `diffMap`. The result matrices `[freqs x timepoints x subjects]` for specific performance metrics can be extracted using dot notation (e.g. `diffMap.auc`). Only the mean accuracy and the area under the curve are implemented for this analysis. 
+```matlab
+% Initialize and configure plots
+graph = mvpalab_plotinit();
+graph.xlim = [-100 1000];
 
-Additionally, if enabled, this function also implements the statistical permutation analysis, returning the `stats` variable, which includes the statistically significant clusters.
+% Load results if needed: 
+load results/diffMaps/result.mat
+
+% Mean accuracy plot (no statistical significance)
+figure;
+subplot(1,2,1)
+hold on
+mvpalab_plotfreqcont(graph,cfg,result);
+
+% Load results and and statistics if needed:
+load results/diffMaps/stats.mat
+
+% Mean accuracy plot (statistical significance)
+subplot(1,2,2)
+hold on
+mvpalab_plotfreqcont(graph,cfg,result,stats);
+
+```
+
