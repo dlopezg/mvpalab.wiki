@@ -36,12 +36,12 @@ cfg.sf.nfreq  = 40;
 
 Each of these frequency bands can be linear (`.fspac = 'lin'`) or logarithmically (`.fspac = 'log'`) spaced as shown in the following figure:
 
-<br/><br/>
+<br/>
 
 ![mvpalab-filters](https://imgur.com/SmZv0SB.png)
 > **Figure 10. Removed frequencies:** magnitude response for both linear and logarithmically spaced band-stop sliding filters. 60 frequency bands, 1408 filter order, Blackman window, 2Hz overlapped bandwidth. 
 
-<br/><br/>
+<br/>
 
 On the one hand, if the frequency bands are linearly spaced, the frequency resolution is equally distributed across the entire spectrum. On the other hand, a higher frequency resolution is found in the low part of the spectrum if the frequency bands are logarithmically spaced. This is especially interesting for investigations focusing in the study of the lower part of the M/EEG spectrum (α,β and θ frequency bands).
 
