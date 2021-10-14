@@ -37,11 +37,11 @@
 * [Parallel computation](https://github.com/dlopezg/mvpalab/wiki/Analysis-Configuration#parallel-computation)
 
 ## Main decoding analyses
-* [Multivariate Pattern Analysis (MVPA)](https://github.com/dlopezg/mvpalab/wiki/Main-Analyses#multivariate-pattern-analysis)
-* [Multivariate Cross-Classification (MVCC)](https://github.com/dlopezg/mvpalab/wiki/Main-Analyses#multivariate-cross-classification)
-* [Temporal generalization matrix](https://github.com/dlopezg/mvpalab/wiki/Main-Analyses#temporal-generalization-matrix)
-* [Feature contribution analysis](https://github.com/dlopezg/mvpalab/wiki/Main-Analyses#feature-contribution-analysis)
-* [Frequency contribution analysis](https://github.com/dlopezg/mvpalab/wiki/Main-Analyses#frequency-contribution-analysis)
+* [Multivariate Pattern Analysis (MVPA)](https://github.com/dlopezg/mvpalab/wiki/MVPA)
+* [Multivariate Cross-Classification (MVCC)](https://github.com/dlopezg/mvpalab/wiki/MVCC)
+* [Temporal generalization matrix](https://github.com/dlopezg/mvpalab/wiki/Temporal-Generalization-Matrix)
+* [Feature contribution analysis](https://github.com/dlopezg/mvpalab/wiki/Feature-Contribution-Analysis)
+* [Frequency contribution analysis](https://github.com/dlopezg/mvpalab/wiki/Frequency-Contribution-Analysis)
 
 ## Statistics
 * [Cluster-based permutation test](https://github.com/dlopezg/mvpalab/wiki/Statistics#cluster-based-permutation-test)
