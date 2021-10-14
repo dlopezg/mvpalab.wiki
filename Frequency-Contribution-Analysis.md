@@ -7,7 +7,7 @@ Accordingly, if the classification performance at any given point is higher for 
 
 <br/><br/>
 
-![mvpalab-sf](https://imgur.com/eUPihVA.png)
+>![mvpalab-sf](https://imgur.com/eUPihVA.png)
 > **Figure 1. Sliding filter analysis diagram.** This analysis compares in a time-resolved way the classification performance between the original dataset and a filtered-out version in which a certain frequency band has been removed. This procedure is repeated for each frequency band (step) returning a classification performance difference map which indicates how each frequency band contributes to the classification performance.
 
 <br/><br/>
@@ -38,8 +38,8 @@ Each of these frequency bands can be linear (`.fspac = 'lin'`) or logarithmicall
 
 <br/>
 
-![mvpalab-filters](https://imgur.com/SmZv0SB.png)
-> **Figure 10. Removed frequencies:** magnitude response for both linear and logarithmically spaced band-stop sliding filters. 60 frequency bands, 1408 filter order, Blackman window, 2Hz overlapped bandwidth. 
+>![mvpalab-filters](https://imgur.com/SmZv0SB.png)
+> **Figure 2. Removed frequencies:** magnitude response for both linear and logarithmically spaced band-stop sliding filters. 60 frequency bands, 1408 filter order, Blackman window, 2Hz overlapped bandwidth. 
 
 <br/>
 
