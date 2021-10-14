@@ -37,11 +37,13 @@
 * [Parallel computation](https://github.com/dlopezg/mvpalab/wiki/Analysis-Configuration#parallel-computation)
 
 ## Main decoding analyses
+* [Sample EEG dataset](https://github.com/dlopezg/mvpalab/wiki/Demo-data)
 * [Multivariate Pattern Analysis (MVPA)](https://github.com/dlopezg/mvpalab/wiki/MVPA)
 * [Multivariate Cross-Classification (MVCC)](https://github.com/dlopezg/mvpalab/wiki/MVCC)
 * [Temporal generalization matrix](https://github.com/dlopezg/mvpalab/wiki/Temporal-Generalization-Matrix)
 * [Feature contribution analysis](https://github.com/dlopezg/mvpalab/wiki/Feature-Contribution-Analysis)
 * [Frequency contribution analysis](https://github.com/dlopezg/mvpalab/wiki/Frequency-Contribution-Analysis)
+    - [Overview](https://github.com/dlopezg/mvpalab/wiki/Frequency-Contribution-Analysis#Overview)
 
 ## Statistics
 * [Cluster-based permutation test](https://github.com/dlopezg/mvpalab/wiki/Statistics#cluster-based-permutation-test)
@@ -51,14 +53,6 @@
     - [Result representation pipeline](https://github.com/dlopezg/mvpalab/wiki/Plot-the-results#result-representation-pipeline)
     - [High-level plotting functions](https://github.com/dlopezg/mvpalab/wiki/Plot-the-results#high-level-plotting-functions)
     - [Extra configuration parameters](https://github.com/dlopezg/mvpalab/wiki/Plot-the-results#extra-configuration-parameters)
-
-## Demo scripts and data
-* [Sample EEG dataset](https://github.com/dlopezg/mvpalab/wiki/Demo-data)
-* [Multivariate Pattern Analysis (MVPA)](https://github.com/dlopezg/mvpalab/wiki/Demo-MVPA)
-    - [mvpa_demo.m](https://github.com/dlopezg/mvpalab/wiki/Demo-MVPA#mvpa-demo-m)
-    - [cfg_file.m](https://github.com/dlopezg/mvpalab/wiki/Demo-MVPA#cfg-file-m)
-    - [cfg_file_advanced.m](https://github.com/dlopezg/mvpalab/wiki/Demo-MVPA#demo-mvpa-configuration-file)
-    - [mvpa_plot.m](https://github.com/dlopezg/mvpalab/wiki/Demo-MVPA#demo-mvpa-configuration-file)
 
 ***
 ![logo](https://imgur.com/0h1R0nN.png)
