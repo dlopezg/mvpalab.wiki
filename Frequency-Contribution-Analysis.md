@@ -1,4 +1,4 @@
-## Frequency contribution analysis: overview
+## Overview
 The contribution of different frequency bands to the overall decoding performance can be assessed in MVPAlab through an exploratory sliding filter approach. To this end, the original EEG signal can be pre-filtered using a band stop sliding FIR filter. Therefore, different frequency bands can be filtered-out of the original EEG data, producing new filtered versions of the original dataset. 
 
 The classic time-resolved multivariate analysis is now computed for each filtered-out version of the data. The importance of each filtered-out band is quantified computing the difference maps in decoding performance between the filtered and the original decoding results. 
@@ -62,7 +62,7 @@ cfg.sf.order = 1408;
 > Please see [[1](https://doi.org/10.1016/j.neuron.2019.02.039),[2](https://doi.org/10.3389/fpsyg.2011.00365)] for a deeper understanding of how brain signals can be affected by filtering processes.
 
 
-## Frequency contribution analysis: Computation pipeline
+## Demo script:
 The complete sliding filter analysis pipeline is coded in both `mvpalab_import(cfg)` and `mvpalab_sfilter(cfg)` functions: 
 
 ```matlab
