@@ -1,6 +1,6 @@
 
 
-# Overview
+# Documentation
 
 ## Installation
 * [Compatibility and requirements](https://github.com/dlopezg/mvpalab/wiki/Installation#compatibility-and-requirements)
