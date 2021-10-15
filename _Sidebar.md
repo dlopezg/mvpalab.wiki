@@ -44,7 +44,7 @@
 * [Feature contribution analysis](https://github.com/dlopezg/mvpalab/wiki/Feature-Contribution-Analysis)
     - [Overview](https://github.com/dlopezg/mvpalab/wiki/Feature-Contribution-Analysis#Overview)
     - [Configuration](https://github.com/dlopezg/mvpalab/wiki/Feature-Contribution-Analysis#Configuration)
-    - [Result representation](https://github.com/dlopezg/mvpalab/wiki/Feature-Contribution-Analysis#Demo-script)
+    - [Result representation](https://github.com/dlopezg/mvpalab/wiki/Feature-Contribution-Analysis#Result-representation)
 * [Frequency contribution analysis](https://github.com/dlopezg/mvpalab/wiki/Frequency-Contribution-Analysis)
     - [Overview](https://github.com/dlopezg/mvpalab/wiki/Frequency-Contribution-Analysis#Overview)
     - [Configuration](https://github.com/dlopezg/mvpalab/wiki/Frequency-Contribution-Analysis#Configuration)
