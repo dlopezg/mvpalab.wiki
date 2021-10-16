@@ -50,7 +50,7 @@
 * [Frequency contribution analysis](https://github.com/dlopezg/mvpalab/wiki/Frequency-Contribution-Analysis)
     - [Overview](https://github.com/dlopezg/mvpalab/wiki/Frequency-Contribution-Analysis#Overview)
     - [Configuration](https://github.com/dlopezg/mvpalab/wiki/Frequency-Contribution-Analysis#Configuration)
-    - [Demo script](https://github.com/dlopezg/mvpalab/wiki/Frequency-Contribution-Analysis#Demo-script)
+    - [Demo script](https://github.com/dlopezg/mvpalab/wiki/Frequency-Contribution-Analysis#Demo-scripts)
 
 ## Statistics
 * [Cluster-based permutation test](https://github.com/dlopezg/mvpalab/wiki/Statistics#cluster-based-permutation-test)
