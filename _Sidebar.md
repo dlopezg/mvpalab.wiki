@@ -38,13 +38,15 @@
 
 ## Main decoding analyses
 * [Sample EEG dataset](https://github.com/dlopezg/mvpalab/wiki/Demo-data)
-* [Multivariate Pattern Analysis (MVPA)](https://github.com/dlopezg/mvpalab/wiki/Multivariate-Pattern-Analysis)
+* [Multivariate Pattern Analysis](https://github.com/dlopezg/mvpalab/wiki/Multivariate-Pattern-Analysis)
     - [Overview](https://github.com/dlopezg/mvpalab/wiki/Multivariate-Pattern-Analysis#Overview)
     - [Demo scripts](https://github.com/dlopezg/mvpalab/wiki/Multivariate-Pattern-Analysis#Demo-Scripts)
-* [Multivariate Cross-Classification (MVCC)](https://github.com/dlopezg/mvpalab/wiki/Multivariate-Cross-Classification)
+* [Multivariate Cross-Classification](https://github.com/dlopezg/mvpalab/wiki/Multivariate-Cross-Classification)
     - [Overview](https://github.com/dlopezg/mvpalab/wiki/Multivariate-Cross-Classification#Overview)
     - [Demo scripts](https://github.com/dlopezg/mvpalab/wiki/Multivariate-Cross-Classification#Demo-Scripts)
 * [Temporal generalization matrix](https://github.com/dlopezg/mvpalab/wiki/Temporal-Generalization-Matrix)
+    - [Overview](https://github.com/dlopezg/mvpalab/wiki/Temporal-Generalization-Matrix#Overview)
+    - [Demo scripts](https://github.com/dlopezg/mvpalab/wiki/Temporal-Generalization-Matrix#Demo-Scripts)
 * [Feature contribution analysis](https://github.com/dlopezg/mvpalab/wiki/Feature-Contribution-Analysis)
     - [Overview](https://github.com/dlopezg/mvpalab/wiki/Feature-Contribution-Analysis#Overview)
     - [Configuration](https://github.com/dlopezg/mvpalab/wiki/Feature-Contribution-Analysis#Configuration)
