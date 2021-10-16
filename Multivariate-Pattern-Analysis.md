@@ -21,6 +21,13 @@ The classification procedure, for each participant, run as follows:
 * To evaluate the model performance, the classification algorithms are trained and validated, resulting in a single performance value for each time-point and participant. The classification performance at the group level was calculated by averaging these values across participants. The chance level was calculated following the former analysis but using randomly permuted labels for each trial.
 
 
+<br/>
+
+> ![mvpalab-results](https://imgur.com/URBZ5R6.png)
+> _**Figure 2. Time-resolved MVPA results.**_ _**(a)**_ Decoding performance (f1-score) for different classification models at a group-level: support vector ma-chine vs. linear discriminant analysis. Single subject plots are represented in dashed and dotted lines. Significant clusters are highlighted using horizontal colored bars. Shaded areas represent the standard error of the mean. _**(b)**_ Group-level decoding performance for different number of features when PCA is applied. _**(c)**_ Group-level decoding performance as a function of the selected number of trials to average. _**(d)**_ Group-level decoding performance when different power envelopes are extracted and employed as features instead of the raw voltage.
+
+<br/>
+
 ## Demo scripts:
 
 To compute a time-resolved Multivariate Pattern Analysis, a classification model is trained and cross-validated for each time point and participant individually, extracting different performance metrics according to the `cfg` structure. All of this process is coded in the function `mvpalab_mvpa(cfg,fv)`, which computes the decoding analysis completely:
