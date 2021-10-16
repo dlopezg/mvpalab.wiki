@@ -71,7 +71,7 @@ This `mvpalab_mvpa()` function returns an updated version of the configuration s
 <br/>
 
 >![mvpalab-result](https://imgur.com/r14y7yT.png)
-> **Figure 2. Data structure of the result file.** Performance values are stored in 1 x timepoint x subject matrices. Group-level performance values can be calculated computing the mean across the third dimension.
+> **Figure 3. Data structure of the result file.** Performance values are stored in 1 x timepoint x subject matrices. Group-level performance values can be calculated computing the mean across the third dimension.
 
 <br/>
 
