@@ -38,7 +38,9 @@
 
 ## Main decoding analyses
 * [Sample EEG dataset](https://github.com/dlopezg/mvpalab/wiki/Demo-data)
-* [Multivariate Pattern Analysis (MVPA)](https://github.com/dlopezg/mvpalab/wiki/MVPA)
+* [Multivariate Pattern Analysis (MVPA)](https://github.com/dlopezg/mvpalab/wiki/Multivariate-Pattern-Analysis)
+    - [Overview](https://github.com/dlopezg/mvpalab/wiki/Multivariate-Pattern-Analysis#Overview)
+    - [Demo scripts](https://github.com/dlopezg/mvpalab/wiki/Multivariate-Pattern-Analysis#Demo-Scripts)
 * [Multivariate Cross-Classification (MVCC)](https://github.com/dlopezg/mvpalab/wiki/MVCC)
 * [Temporal generalization matrix](https://github.com/dlopezg/mvpalab/wiki/Temporal-Generalization-Matrix)
 * [Feature contribution analysis](https://github.com/dlopezg/mvpalab/wiki/Feature-Contribution-Analysis)
