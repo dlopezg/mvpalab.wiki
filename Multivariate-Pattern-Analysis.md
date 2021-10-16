@@ -25,6 +25,9 @@ The classification procedure, for each participant, run as follows:
 
 To compute a time-resolved Multivariate Pattern Analysis, a classification model is trained and cross-validated for each time point and participant individually, extracting different performance metrics according to the `cfg` structure. All of this process is coded in the function `mvpalab_mvpa(cfg,fv)`, which computes the decoding analysis completely:
 
+<br/>
+
+_**mvpa_demo.m**_
 ```matlab
 
 %% MVPAlab TOOLBOX - (mvpa_demo.m)
@@ -44,6 +47,7 @@ run cfg_file; % cfg_file_advanced for advanced configuration.
 [result,cfg] = mvpalab_mvpa(cfg,fv);
 
 % Compute permutation maps and run statistical analysis:
+% [OPTIONAL]
 [permaps,cfg] = mvpalab_permaps(cfg,fv);
 stats = mvpalab_permtest(cfg,result,permaps);
 
@@ -61,6 +65,36 @@ This `mvpalab_mvpa()` function returns an updated version of the configuration s
 
 >![mvpalab-result](https://imgur.com/r14y7yT.png)
 > **Figure 2. Data structure of the result file.** Performance values are stored in 1 x timepoint x subject matrices. Group-level performance values can be calculated computing the mean across the third dimension.
+
+<br/>
+
+
+Here you can find a basic configuration file for the former analysis:
+
+_**cfg_file.m**_
+
+```matlab
+
+%% Basic configuration file for MVPA analysis - Folder and data files:
+
+cfg.analysis = 'MVPA';
+cfg.location = pwd;
+
+% Condition indentifiers:
+cfg.study.conditionIdentifier{1,1} = 'condition_a';
+cfg.study.conditionIdentifier{1,2} = 'condition_b';
+
+% Data paths:
+cfg.study.dataPaths{1,1} = 'C:\Users\Cimcyc\Desktop\data\condition_a\';
+cfg.study.dataPaths{1,2} = 'C:\Users\Cimcyc\Desktop\data\condition_b\';
+
+% Data files:
+cfg.study.dataFiles{1,1} = {'1.mat','2.mat','3.mat'};
+cfg.study.dataFiles{1,2} = {'1.mat','2.mat','3.mat'};
+
+```
+
+And finally, the following script generate a graphic representation of the result:
 
 
 
