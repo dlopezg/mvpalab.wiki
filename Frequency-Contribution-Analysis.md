@@ -14,7 +14,7 @@ Accordingly, if the classification performance at any given point is higher for 
 
 By definition, this analysis can be computed in a time-resolved manner (without temporal generalization) and using only the mean accuracy or the AUC as performance metric.
 
-## Configuration:
+## Configuration
 Several parameters should be defined in the MVPAlab con-figuration structure to compute the sliding filter procedure:
 
 ```matlab
@@ -62,7 +62,7 @@ cfg.sf.order = 1408;
 > Please see [[1](https://doi.org/10.1016/j.neuron.2019.02.039),[2](https://doi.org/10.3389/fpsyg.2011.00365)] for a deeper understanding of how brain signals can be affected by filtering processes.
 
 
-## Demo scripts:
+## Demo scripts
 The complete sliding filter analysis pipeline is coded in the following main script:: 
 
 
