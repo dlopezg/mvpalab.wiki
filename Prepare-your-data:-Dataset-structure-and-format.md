@@ -3,7 +3,7 @@ MVPAlab is designed to read and work with epoched data from two of the most empl
 ![mvpalab-folder](https://imgur.com/QeS0vB9.png)
 
 ### EEGLAB data:
-EEGlab format `.set` is also supported. If EEGlab was used for the data preprocessing, users should save the entire EEG structure for each participant, not only the EEG.data matrix. MVPAlab collects additional information from the data file, such as sampling frequency `EEG.srate`, the location of the electrodes `EEG.chanlocs` or data time points `EEG.times`. 
+EEGlab format `.set` is also supported. If EEGlab was used for the data preprocessing, users should save the entire EEG structure for each participant, not only the `EEG.data` matrix. MVPAlab collects additional information from the data file, such as sampling frequency `EEG.srate`, the location of the electrodes `EEG.chanlocs` or data time points `EEG.times`. 
 
 ### Fieldtrip data:
 In the same way, if FieldTrip is used, users must save the entire data structure, as MVPAlab reads the required subject’s data from `data.trial`, `data.time` and `data.fsample`.
