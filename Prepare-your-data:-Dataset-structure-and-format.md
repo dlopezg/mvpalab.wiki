@@ -20,13 +20,17 @@ input.fs
 input.format
 ```
 
+<br/>
+
+![mvpalab-format](https://imgur.com/VkuxN8R.jpg)
+
+<br/>
+
+
 * The field `input.data` should contain a data matrix `[electrodes x timepoints x trials]` with the epoched data. 
 * A time vector `[1 x timepoints]` indicating the exact timing of each data sample should be included in `input.times`. If this time vector is not specified, the MVPAlab Toolbox automatically generates a consecutive number vector from one to the total number of samples.
 * The sampling frequency of the original dataset is also required and must be indicated in the `input.fs` field.
 * Finally, you must indicate that the standard format is used for your data: `input.format = 'mvpalab'`. 
-
-
-> ![mvpalab-format](https://imgur.com/VkuxN8R.jpg)
 
 <br/>
 <br/>
