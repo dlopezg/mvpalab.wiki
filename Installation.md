@@ -26,10 +26,10 @@ The MVPAlab toolbox installation is quite simple:
 3. Add the MVPAlab folder to the MATLAB path.
    * Open MATLAB
    * Click on `Set Path` button under the `HOME` menu.
-   * Add `mvpalab` folder by clicking in **add with subfolders...** button.
+   * Add `mvpalab` folder by clicking in **add Folder...** button.
    * Click on `Save` and `Close` button
 
-![mvpalab_path](https://imgur.com/VWXnDOr.png)
+![mvpalab_path](https://imgur.com/BeFUGfV.png)
 
 
 # Run MVPAlab Toolbox
