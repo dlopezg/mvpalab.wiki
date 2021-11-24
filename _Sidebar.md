@@ -66,4 +66,4 @@
     - [Extra configuration parameters](https://github.com/dlopezg/mvpalab/wiki/Plot-the-results#extra-configuration-parameters)
 
 ***
-![logo](https://imgur.com/0h1R0nN.png)
+![logo](https://imgur.com/q5DDD9e.png)
