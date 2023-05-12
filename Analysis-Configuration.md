@@ -90,7 +90,11 @@ cfg.normdata = 4;  % 0 – Disabled
 
 ## Data smoothing
 
-Data smoothing is a procedure employed in recent M/EEG studies to attenuate unwanted noise. MVPAlab implements an optional data smoothing step that can be computed before multivariate analyses. This procedure is based on MATLAB builtin function `smooth`, which smooths M/EEG data points using a moving average filter. 
+Data smoothing is a procedure employed in recent M/EEG studies to attenuate unwanted noise. MVPAlab implements an optional data smoothing step that can be computed before multivariate analyses. 
+
+### Moving average:
+
+This procedure is based on MATLAB builtin function `smooth`, which smooths M/EEG data points using a moving average filter. 
 
 The length of the smoothing window can be specified in the variable `cfg.smoothdata.window` and should be an odd number. For a window length of 5 time points, the smoothed version of the original signal is computed as follows:
 
@@ -99,6 +103,10 @@ The length of the smoothing window can be specified in the variable `cfg.smoothd
 `y_smoothed(3)` = `(y(1) + y(2) + y(3) + y(4) + y(5))/5` <br/>
 `y_smoothed(4)` = `(y(2) + y(3) + y(4) + y(5) + y(6))/5` <br/>
 `...`
+
+### Gaussian kernel:
+
+This procedure is based on MATLAB builtin function `smoothdata`, if this function is available in your distribution of MATLAB it smooths M/EEG data points with a Gaussian-weighted moving average filter. 
 
 Data smoothing is disabled `.method = 'none'` by default and can be enabled and configured in the MVPAlab configuration file as follows:
 
