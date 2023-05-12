@@ -106,7 +106,7 @@ The length of the smoothing window can be specified in the variable `cfg.smoothd
 
 ### Gaussian kernel:
 
-This procedure is based on MATLAB builtin function `smoothdata`, if this function is available in your distribution of MATLAB it smooths M/EEG data points with a Gaussian-weighted moving average filter. 
+This procedure is based on MATLAB builtin function `smoothdata`. If this function is available in your MATLAB distribution it smooths M/EEG data points with a Gaussian-weighted moving average filter. 
 
 Data smoothing is disabled `.method = 'none'` by default and can be enabled and configured in the MVPAlab configuration file as follows:
 
