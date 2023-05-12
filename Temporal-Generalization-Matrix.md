@@ -41,6 +41,20 @@ cfg.study.dataFiles{1,2} = {'1.mat','2.mat','3.mat'};
 cfg.classmodel.tempgen = true;
 ```
 
+Please, note that asymmetrical windows can be defined to compute the temporal generalization matrix. In this case, both the training and testing time windows should be defined:
+
+```matlab
+
+% Train window:
+cfg.tm.tpstart   = 0;
+cfg.tm.tpend     = 0;
+
+% Test window:
+cfg.tm.tpstart_  = 0;
+cfg.tm.tpend_    = 0;
+
+´´´
+
 And finally, the following scripts generate a graphic representation of the result:
 
 ```matlab
