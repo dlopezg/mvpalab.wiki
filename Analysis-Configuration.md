@@ -112,7 +112,8 @@ Data smoothing is disabled `.method = 'none'` by default and can be enabled and 
 
 ```matlab
 
-cfg.smoothdata.method  = 'moving';
+cfg.smoothdata.method  = 'moving';    % Moving average
+cfg.smoothdata.method  = 'gaussian';  % Gaussian kernel
 cfg.smoothdata.window  = 5;
 
 ```
