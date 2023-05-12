@@ -47,11 +47,11 @@ Please, note that asymmetrical windows can be defined to compute the temporal ge
 
 % Train window:
 cfg.tm.tpstart   = 0;
-cfg.tm.tpend     = 0;
+cfg.tm.tpend     = 200;
 
 % Test window:
-cfg.tm.tpstart_  = 0;
-cfg.tm.tpend_    = 0;
+cfg.tm.tpstart_  = 400;
+cfg.tm.tpend_    = 800;
 
 ```
 
