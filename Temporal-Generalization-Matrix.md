@@ -53,7 +53,7 @@ cfg.tm.tpend     = 0;
 cfg.tm.tpstart_  = 0;
 cfg.tm.tpend_    = 0;
 
-´´´
+```
 
 And finally, the following scripts generate a graphic representation of the result:
 
