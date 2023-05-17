@@ -120,7 +120,7 @@ cfg.smoothdata.window  = 5;
 
 ## Analysis timing
 
-By default, MVPAlab computes the time-resolved decoding analysis for each timepoint across the entire M/EEG epoch. However, the user can define a specific region of interest (time window) and a different step size as follows:
+By default, MVPAlab computes the time-resolved decoding analysis for each time point across the entire M/EEG epoch. However, the user can define a specific region of interest (time window) and a different step size as follows:
 
 ```matlab
 
@@ -133,6 +133,25 @@ cfg.tm.tpsteps   = 3;
 
 This way, the temporal decoding analysis will be computed from -200ms (`.tpstart`) to 1500ms (`.tpend`) not for each timepoint but for every three (`.tpsteps`) timepoints. Note that increasing the step size decreases the processing time but also causes a reduction in the temporal resolution of the decoding results.
 
+## Channel selection
+
+By default, MVPAlab computes the selected decoding analysis using all the available channels (electrodes) in the dataset. However, a specific set of channels of interest can be defined, which allows you to focus on the channels that are most relevant to your analysis. This set of electrodes can be defined as follows:
+
+```matlab
+
+cfg.channels.selected = [3, 13, 23, 33, 43, 53, 63];
+
+
+```
+
+Note that each number corresponds to the index of the selected electrode. In order to use the entire set of electrodes, the list of selected electrodes should be empty:
+
+```matlab
+
+cfg.channels.selected = [];
+
+
+```
 
 ## Dimensionality reduction
 
