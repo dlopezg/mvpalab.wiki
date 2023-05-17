@@ -141,7 +141,6 @@ By default, MVPAlab computes the selected decoding analysis using all the availa
 
 cfg.channels.selected = [3, 13, 23, 33, 43, 53, 63];
 
-
 ```
 
 Note that each number corresponds to the index of the selected electrode. In order to use the entire set of electrodes, the list of selected electrodes should be empty:
@@ -149,7 +148,6 @@ Note that each number corresponds to the index of the selected electrode. In ord
 ```matlab
 
 cfg.channels.selected = [];
-
 
 ```
 
